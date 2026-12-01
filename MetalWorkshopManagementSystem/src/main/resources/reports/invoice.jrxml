@@ -1,0 +1,109 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="invoice" language="java" pageWidth="595" pageHeight="842" columnWidth="515" leftMargin="40" rightMargin="40" topMargin="40" bottomMargin="40" uuid="7b8e2b54-9c4b-4a3a-9c44-8f31f0a5c101">
+	<parameter name="INVOICE_ID" class="java.lang.Integer"/>
+	<query language="sql"><![CDATA[SELECT
+                inv.invoice_id,
+                inv.job_id,
+                inv.invoice_no,
+                inv.invoice_date,
+                inv.total_amount,
+                inv.status,
+                q.quotation_no,
+                c.full_name AS client_name,
+                c.phone AS client_phone,
+                c.email AS client_email,
+                c.address AS client_address
+            FROM invoices inv
+            LEFT JOIN job_orders jo ON inv.job_id = jo.job_id
+            LEFT JOIN quotations q ON jo.quotation_id = q.quotation_id
+            LEFT JOIN estimates e ON q.estimate_id = e.estimate_id
+            LEFT JOIN inquiries i ON e.inquiry_id = i.inquiry_id
+            LEFT JOIN clients c ON i.client_id = c.client_id
+            WHERE inv.invoice_id = $P{INVOICE_ID}]]></query>
+	<field name="invoice_id" class="java.lang.Integer"/>
+	<field name="job_id" class="java.lang.Integer"/>
+	<field name="invoice_no" class="java.lang.String"/>
+	<field name="invoice_date" class="java.sql.Date"/>
+	<field name="total_amount" class="java.math.BigDecimal"/>
+	<field name="status" class="java.lang.String"/>
+	<field name="quotation_no" class="java.lang.String"/>
+	<field name="client_name" class="java.lang.String"/>
+	<field name="client_phone" class="java.lang.String"/>
+	<field name="client_email" class="java.lang.String"/>
+	<field name="client_address" class="java.lang.String"/>
+	<title height="85">
+		<element kind="staticText" uuid="915b09cf-495a-42e5-b960-59563503631a" x="0" y="0" width="340" height="28" fontSize="18.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[GAJANAYAKE ENGINEERING WORKS]]></text>
+		</element>
+		<element kind="staticText" uuid="5dbb3a40-8d09-44ed-a87f-624748c653e9" x="0" y="28" width="340" height="20" fontSize="11.0" vTextAlign="Middle">
+			<text><![CDATA[Metal & Welding Workshop — Gangodawila, Nugegoda]]></text>
+		</element>
+		<element kind="staticText" uuid="3c2cae2a-ec03-422b-8ee5-ed3e7d31caab" x="350" y="0" width="165" height="32" fontSize="20.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<text><![CDATA[INVOICE]]></text>
+		</element>
+		<element kind="line" uuid="a4ac875b-8602-4cf1-866e-1eba86f8b8f5" x="0" y="60" width="515" height="1"/>
+	</title>
+	<pageHeader height="110">
+		<element kind="staticText" uuid="93414b1a-9456-48aa-9616-5c2dc37d91f0" x="0" y="0" width="240" height="18" fontSize="11.0" bold="true">
+			<text><![CDATA[BILL TO]]></text>
+		</element>
+		<element kind="textField" uuid="512e017d-e749-4fb4-9e4b-5df9090bb8af" x="0" y="20" width="250" height="18" blankWhenNull="true">
+			<expression><![CDATA[$F{client_name}]]></expression>
+		</element>
+		<element kind="textField" uuid="54631c58-b1dd-4c1a-9e77-1c98f252f835" x="0" y="38" width="250" height="18" blankWhenNull="true">
+			<expression><![CDATA[$F{client_address}]]></expression>
+		</element>
+		<element kind="textField" uuid="5abc1578-eedc-4117-8f84-59625d773253" x="0" y="56" width="250" height="18" blankWhenNull="true">
+			<expression><![CDATA[$F{client_phone}]]></expression>
+		</element>
+		<element kind="textField" uuid="fb4afc19-71eb-4ee9-a239-e6f45b27b1b4" x="0" y="74" width="250" height="18" blankWhenNull="true">
+			<expression><![CDATA[$F{client_email}]]></expression>
+		</element>
+		<element kind="staticText" uuid="59e7343c-f87f-4127-9018-118e74466ecb" x="300" y="0" width="100" height="18" bold="true">
+			<text><![CDATA[Invoice No:]]></text>
+		</element>
+		<element kind="textField" uuid="56084224-c8bd-4869-abe7-05e11b2eda44" x="400" y="0" width="115" height="18" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{invoice_no}]]></expression>
+		</element>
+		<element kind="staticText" uuid="42d6e3f6-3624-4a8f-aef7-589bc65bd441" x="300" y="20" width="100" height="18" bold="true">
+			<text><![CDATA[Invoice Date:]]></text>
+		</element>
+		<element kind="textField" uuid="4cc10d2c-b674-45db-a3b6-059274be543a" x="400" y="20" width="115" height="18" pattern="yyyy-MM-dd" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{invoice_date}]]></expression>
+		</element>
+		<element kind="staticText" uuid="5a279f2f-c77d-4a68-adc6-7062e8a4fbfd" x="300" y="40" width="100" height="18" bold="true">
+			<text><![CDATA[Job ID:]]></text>
+		</element>
+		<element kind="textField" uuid="36e553ca-1e66-4e78-9d31-c163ce12b49a" x="400" y="40" width="115" height="18" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{job_id}]]></expression>
+		</element>
+		<element kind="staticText" uuid="31768479-aa93-47bc-8147-de841025e045" x="300" y="60" width="100" height="18" bold="true">
+			<text><![CDATA[Quotation No:]]></text>
+		</element>
+		<element kind="textField" uuid="ea2f7171-6f09-41be-a6f0-42f2080e849a" x="400" y="60" width="115" height="18" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{quotation_no}]]></expression>
+		</element>
+		<element kind="staticText" uuid="8d7b3f2e-fb9f-4916-9d91-40711c541407" x="300" y="80" width="100" height="18" bold="true">
+			<text><![CDATA[Status:]]></text>
+		</element>
+		<element kind="textField" uuid="4ddc528b-ba28-41d0-8308-5c32b9449223" x="400" y="80" width="115" height="18" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{status}]]></expression>
+		</element>
+	</pageHeader>
+	<detail>
+		<band height="70">
+			<element kind="line" uuid="8184de07-3e94-4570-b714-a1a084257c60" x="0" y="5" width="515" height="1"/>
+			<element kind="staticText" uuid="be6e3dc8-b939-4526-9479-915f65cc7901" x="280" y="20" width="120" height="24" fontSize="12.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[Total (LKR):]]></text>
+			</element>
+			<element kind="textField" uuid="3accea78-e8fb-400b-b32e-3c4c4352d056" x="405" y="20" width="110" height="24" fontSize="12.0" pattern="#,##0.00" bold="true" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{total_amount}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="35">
+		<element kind="staticText" uuid="f6bada45-2b2e-4359-8e9e-b229e142bb32" x="0" y="10" width="515" height="20" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Thank you for your business — Gajanayake Engineering Works]]></text>
+		</element>
+	</pageFooter>
+</jasperReport>

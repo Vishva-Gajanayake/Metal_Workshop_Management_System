@@ -530,7 +530,7 @@ public class OffCutsController implements Initializable {
 
     @FXML
     void clickBtnDiscard(ActionEvent event) {
-        updateStatusOnly(OffCutStatus.DISCARD);
+        updateStatusOnly(OffCutStatus.DISCARDED);
     }
 
     private void updateStatusOnly(OffCutStatus newStatus) {

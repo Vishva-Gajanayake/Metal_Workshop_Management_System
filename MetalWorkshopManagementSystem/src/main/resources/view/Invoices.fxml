@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="invoicesPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.InvoicesController">
+   <children>
+      <!-- Top Subtitle -->
+      <Label fx:id="subtitleLbl" layoutX="24.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Issue invoices and print PDF receipts" />
+
+      <!-- ===== Left Section: Search & Invoices Table ===== -->
+      <TextField fx:id="searchInvoiceTxt" layoutX="24.0" layoutY="44.0" onKeyReleased="#searchInvoices" prefHeight="38.0" prefWidth="420.0" promptText="Search invoices..." style="-fx-background-color: #09090B; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #71717A; -fx-border-color: #27272A; -fx-background-radius: 19; -fx-border-radius: 19; -fx-padding: 0 16 0 16;">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </TextField>
+
+      <TableView fx:id="invoicesTable" layoutX="24.0" layoutY="98.0" onMouseClicked="#selectInvoiceRow" prefHeight="532.0" prefWidth="650.0" style="-fx-background-color: #09090B; -fx-control-inner-background: #09090B; -fx-control-inner-background-alt: #111113; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <columns>
+            <TableColumn fx:id="colInvoiceNo" prefWidth="120.0" text="Invoice No" />
+            <TableColumn fx:id="colJob" prefWidth="125.0" text="Job" />
+            <TableColumn fx:id="colDate" prefWidth="125.0" text="Date" />
+            <TableColumn fx:id="colTotal" prefWidth="135.0" text="Total" />
+            <TableColumn fx:id="colStatus" prefWidth="143.0" text="Status" />
+         </columns>
+      </TableView>
+
+      <!-- ===== Right Section: Invoice Details & Summary Card ===== -->
+      <AnchorPane layoutX="694.0" layoutY="44.0" prefHeight="586.0" prefWidth="362.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 12; -fx-border-radius: 12;">
+         <children>
+            <!-- Header & Context Line -->
+            <Label fx:id="invoiceTitleLbl" layoutX="20.0" layoutY="16.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px; -fx-font-weight: bold;" text="Invoice INV-0001" />
+            <Label fx:id="invoiceContextLbl" layoutX="20.0" layoutY="38.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Client: - | Job: -" />
+
+            <!-- Invoice No -->
+            <Label layoutX="20.0" layoutY="68.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Invoice No" />
+            <TextField fx:id="invoiceNoTxt" layoutX="20.0" layoutY="88.0" prefHeight="34.0" prefWidth="152.0" promptText="INV-0001" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
+
+            <!-- Invoice Date -->
+            <Label layoutX="186.0" layoutY="68.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Invoice Date" />
+            <DatePicker fx:id="invoiceDatePicker" layoutX="186.0" layoutY="88.0" prefHeight="34.0" prefWidth="156.0" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <!-- Job Order -->
+            <Label layoutX="20.0" layoutY="134.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Job Order" />
+            <ComboBox fx:id="jobOrderCombo" layoutX="20.0" layoutY="154.0" prefHeight="34.0" prefWidth="322.0" promptText="Select Job Order" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <!-- Total (Rs.) -->
+            <Label layoutX="20.0" layoutY="200.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Total (Rs.)" />
+            <TextField fx:id="totalAmountTxt" layoutX="20.0" layoutY="220.0" prefHeight="34.0" prefWidth="152.0" promptText="0.00" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
+
+            <!-- Status -->
+            <Label layoutX="186.0" layoutY="200.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Status" />
+            <ComboBox fx:id="statusCombo" layoutX="186.0" layoutY="220.0" prefHeight="34.0" prefWidth="156.0" promptText="Select status" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <!-- Summary Box -->
+            <AnchorPane layoutX="20.0" layoutY="272.0" prefHeight="132.0" prefWidth="322.0" style="-fx-background-color: #000000; -fx-border-color: #27272A; -fx-background-radius: 8; -fx-border-radius: 8;">
+               <children>
+                  <Label layoutX="16.0" layoutY="16.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Invoice total" />
+                  <Label fx:id="summaryTotalLbl" layoutX="170.0" layoutY="16.0" prefWidth="136.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 12px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
+
+                  <Label layoutX="16.0" layoutY="44.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Paid so far" />
+                  <Label fx:id="paidSoFarLbl" layoutX="170.0" layoutY="44.0" prefWidth="136.0" style="-fx-text-fill: #34D399; -fx-font-size: 12px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
+
+                  <Label layoutX="16.0" layoutY="84.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="BALANCE DUE" />
+                  <Label fx:id="balanceDueLbl" layoutX="140.0" layoutY="80.0" prefWidth="166.0" style="-fx-text-fill: #F87171; -fx-font-size: 17px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
+               </children>
+            </AnchorPane>
+
+            <!-- Generate PDF Invoice Button -->
+            <Button fx:id="generatePdfBtn" layoutX="20.0" layoutY="422.0" mnemonicParsing="false" onAction="#clickGeneratePdf" prefHeight="38.0" prefWidth="322.0" style="-fx-background-color: #18181B; -fx-text-fill: #FFFFFF; -fx-border-color: #3F3F46; -fx-font-weight: bold; -fx-font-size: 13px; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Generate PDF Invoice" />
+
+            <!-- Save & Print Buttons -->
+            <Button fx:id="saveBtn" layoutX="20.0" layoutY="472.0" mnemonicParsing="false" onAction="#clickSave" prefHeight="36.0" prefWidth="154.0" style="-fx-background-color: #18181B; -fx-text-fill: #4ADE80; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-font-size: 13px; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Save" />
+            <Button fx:id="printBtn" layoutX="188.0" layoutY="472.0" mnemonicParsing="false" onAction="#clickPrint" prefHeight="36.0" prefWidth="154.0" style="-fx-background-color: #18181B; -fx-text-fill: #FAFAFA; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-font-size: 13px; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Print" />
+
+            <!-- Clear Form Button -->
+            <Button fx:id="clearFormBtn" layoutX="20.0" layoutY="518.0" mnemonicParsing="false" onAction="#clickClearForm" prefHeight="34.0" prefWidth="322.0" style="-fx-background-color: #000000; -fx-text-fill: #A1A1AA; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Clear Form" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

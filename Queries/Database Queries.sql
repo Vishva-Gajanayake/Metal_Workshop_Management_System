@@ -101,7 +101,7 @@ CREATE TABLE goods_received (
 	grn_id INT PRIMARY KEY AUTO_INCREMENT,
 	supplier_id INT NOT NULL,
 	received_by INT NOT NULL,
-	received_date DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+	received_date DATE NOT NULL DEFAULT (CURRENT_DATE),
 	invoice_ref VARCHAR(50),
 	total_amount DECIMAL(12, 2) NOT NULL DEFAULT 0,
 	

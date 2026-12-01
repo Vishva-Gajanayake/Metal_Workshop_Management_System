@@ -1,0 +1,165 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="quotation_report" language="java" pageWidth="595" pageHeight="842" columnWidth="515" leftMargin="40" rightMargin="40" topMargin="40" bottomMargin="40" uuid="7f8c3c2a-4c6e-4c4b-9e8a-112233445566">
+	<parameter name="QUOTATION_ID" class="java.lang.Integer"/>
+	<query language="sql"><![CDATA[SELECT
+                q.quotation_id,
+                q.estimate_id,
+                q.quotation_no,
+                q.quotation_date,
+                q.valid_until,
+                q.margin_pct,
+                q.discount_amount,
+                q.total_amount,
+                q.advance_required,
+                q.status,
+                (q.total_amount + q.discount_amount) AS gross_amount
+            FROM quotations q
+            WHERE q.quotation_id = $P{QUOTATION_ID}]]></query>
+	<field name="quotation_id" class="java.lang.Integer"/>
+	<field name="estimate_id" class="java.lang.Integer"/>
+	<field name="quotation_no" class="java.lang.String"/>
+	<field name="quotation_date" class="java.sql.Date"/>
+	<field name="valid_until" class="java.sql.Date"/>
+	<field name="margin_pct" class="java.math.BigDecimal"/>
+	<field name="discount_amount" class="java.math.BigDecimal"/>
+	<field name="total_amount" class="java.math.BigDecimal"/>
+	<field name="advance_required" class="java.math.BigDecimal"/>
+	<field name="status" class="java.lang.String"/>
+	<field name="gross_amount" class="java.math.BigDecimal"/>
+	<title height="92" splitType="Stretch">
+		<element kind="rectangle" uuid="a1000001-0001-0001-0001-000000000001" x="0" y="0" width="515" height="76" backcolor="#1E3A5F">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000002" x="18" y="12" width="330" height="24" forecolor="#FFFFFF" fontName="SansSerif" fontSize="17.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[Gajanayake Engineering Works]]></text>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000003" x="18" y="36" width="330" height="18" forecolor="#CBD5E1" fontName="SansSerif" fontSize="10.0" vTextAlign="Middle">
+			<text><![CDATA[Gangodawila, Nugegoda | Welding & Metal Fabrication]]></text>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000004" x="18" y="54" width="330" height="16" forecolor="#94A3B8" fontName="SansSerif" fontSize="9.0" vTextAlign="Middle">
+			<text><![CDATA[Gates, Grills, Structural Steel & Custom Metal works]]></text>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000005" x="355" y="16" width="142" height="22" forecolor="#FFFFFF" fontName="SansSerif" fontSize="15.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<text><![CDATA[QUOTATION]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000006" x="355" y="40" width="142" height="20" forecolor="#E2E8F0" fontName="SansSerif" fontSize="11.0" bold="true" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$F{quotation_no}]]></expression>
+		</element>
+	</title>
+	<pageHeader height="116" splitType="Stretch">
+		<element kind="rectangle" uuid="a1000001-0001-0001-0001-000000000007" x="0" y="6" width="250" height="100" backcolor="#F8FAFC">
+			<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000008" x="12" y="14" width="120" height="16" forecolor="#475569" fontName="SansSerif" fontSize="9.5" bold="true">
+			<text><![CDATA[Quotation ID:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000009" x="132" y="14" width="106" height="16" forecolor="#0F172A" fontName="SansSerif" fontSize="9.5" bold="true" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{quotation_id}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000010" x="12" y="36" width="120" height="16" forecolor="#475569" fontName="SansSerif" fontSize="9.5" bold="true">
+			<text><![CDATA[Estimate ID:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000011" x="132" y="36" width="106" height="16" forecolor="#0F172A" fontName="SansSerif" fontSize="9.5" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{estimate_id}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000012" x="12" y="58" width="120" height="16" forecolor="#475569" fontName="SansSerif" fontSize="9.5" bold="true">
+			<text><![CDATA[Margin (%):]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000013" x="132" y="58" width="106" height="16" forecolor="#0F172A" fontName="SansSerif" fontSize="9.5" pattern="#,##0.00" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{margin_pct}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000014" x="12" y="80" width="120" height="16" forecolor="#475569" fontName="SansSerif" fontSize="9.5" bold="true">
+			<text><![CDATA[Status:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000015" x="132" y="80" width="106" height="16" forecolor="#1E3A5F" fontName="SansSerif" fontSize="9.5" bold="true" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{status}]]></expression>
+		</element>
+		<element kind="rectangle" uuid="a1000001-0001-0001-0001-000000000016" x="265" y="6" width="250" height="100" backcolor="#F8FAFC">
+			<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000017" x="277" y="14" width="115" height="16" forecolor="#475569" fontName="SansSerif" fontSize="9.5" bold="true">
+			<text><![CDATA[Quotation No:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000018" x="392" y="14" width="111" height="16" forecolor="#0F172A" fontName="SansSerif" fontSize="9.5" bold="true" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{quotation_no}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000019" x="277" y="36" width="115" height="16" forecolor="#475569" fontName="SansSerif" fontSize="9.5" bold="true">
+			<text><![CDATA[Quotation Date:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000020" x="392" y="36" width="111" height="16" forecolor="#0F172A" fontName="SansSerif" fontSize="9.5" pattern="yyyy-MM-dd" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{quotation_date}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000021" x="277" y="58" width="115" height="16" forecolor="#475569" fontName="SansSerif" fontSize="9.5" bold="true">
+			<text><![CDATA[Valid Until:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000022" x="392" y="58" width="111" height="16" forecolor="#0F172A" fontName="SansSerif" fontSize="9.5" pattern="yyyy-MM-dd" blankWhenNull="true" hTextAlign="Right">
+			<expression><![CDATA[$F{valid_until}]]></expression>
+		</element>
+	</pageHeader>
+	<detail>
+		<band height="88" splitType="Stretch">
+			<element kind="rectangle" uuid="a1000001-0001-0001-0001-000000000023" x="0" y="6" width="515" height="24" backcolor="#E2E8F0">
+				<pen lineWidth="0.5" lineColor="#CBD5E1"/>
+			</element>
+			<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000024" x="10" y="8" width="140" height="20" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Quotation No]]></text>
+			</element>
+			<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000025" x="155" y="8" width="90" height="20" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Estimate ID]]></text>
+			</element>
+			<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000026" x="250" y="8" width="130" height="20" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[Advance Req. (Rs.)]]></text>
+			</element>
+			<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000027" x="385" y="8" width="120" height="20" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[Total (Rs.)]]></text>
+			</element>
+			<element kind="rectangle" uuid="a1000001-0001-0001-0001-000000000028" x="0" y="30" width="515" height="36">
+				<pen lineWidth="0.5" lineColor="#CBD5E1"/>
+			</element>
+			<element kind="textField" uuid="a1000001-0001-0001-0001-000000000029" x="10" y="34" width="140" height="28" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" blankWhenNull="true" vTextAlign="Middle">
+				<expression><![CDATA[$F{quotation_no}]]></expression>
+			</element>
+			<element kind="textField" uuid="a1000001-0001-0001-0001-000000000030" x="155" y="34" width="90" height="28" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" blankWhenNull="true" vTextAlign="Middle">
+				<expression><![CDATA[$F{estimate_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="a1000001-0001-0001-0001-000000000031" x="250" y="34" width="130" height="28" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" pattern="#,##0.00" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{advance_required}]]></expression>
+			</element>
+			<element kind="textField" uuid="a1000001-0001-0001-0001-000000000032" x="385" y="34" width="120" height="28" forecolor="#0F172A" fontName="SansSerif" fontSize="10.5" pattern="#,##0.00" bold="true" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{total_amount}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<summary height="160" splitType="Stretch">
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000033" x="295" y="10" width="105" height="18" forecolor="#475569" fontName="SansSerif" fontSize="10.0" vTextAlign="Middle">
+			<text><![CDATA[Gross Amount:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000034" x="400" y="10" width="115" height="18" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" pattern="#,##0.00" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$F{gross_amount}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000035" x="295" y="30" width="105" height="18" forecolor="#475569" fontName="SansSerif" fontSize="10.0" vTextAlign="Middle">
+			<text><![CDATA[Discount Amount:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000036" x="400" y="30" width="115" height="18" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" pattern="#,##0.00" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$F{discount_amount}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000037" x="295" y="50" width="105" height="18" forecolor="#475569" fontName="SansSerif" fontSize="10.0" vTextAlign="Middle">
+			<text><![CDATA[Advance Required:]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000038" x="400" y="50" width="115" height="18" forecolor="#0F172A" fontName="SansSerif" fontSize="10.0" pattern="#,##0.00" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$F{advance_required}]]></expression>
+		</element>
+		<element kind="rectangle" uuid="a1000001-0001-0001-0001-000000000039" x="290" y="76" width="225" height="32" backcolor="#1E3A5F">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000040" x="298" y="80" width="90" height="24" forecolor="#FFFFFF" fontName="SansSerif" fontSize="10.5" bold="true" vTextAlign="Middle">
+			<text><![CDATA[TOTAL (Rs.):]]></text>
+		</element>
+		<element kind="textField" uuid="a1000001-0001-0001-0001-000000000041" x="390" y="80" width="118" height="24" forecolor="#FFFFFF" fontName="SansSerif" fontSize="11.5" pattern="#,##0.00" bold="true" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$F{total_amount}]]></expression>
+		</element>
+		<element kind="staticText" uuid="a1000001-0001-0001-0001-000000000042" x="0" y="130" width="515" height="20" forecolor="#64748B" fontName="SansSerif" fontSize="9.0" italic="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Thank you for choosing Gajanayake Engineering Works.]]></text>
+		</element>
+	</summary>
+</jasperReport>

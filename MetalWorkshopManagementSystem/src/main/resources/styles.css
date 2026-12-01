@@ -1,17 +1,23 @@
 .navBtn {
-    -fx-background-color: #1F3864;
-    -fx-text-fill: white;
+    -fx-background-color: transparent;
+    -fx-text-fill: #A1A1AA;
     -fx-background-radius: 6;
+    -fx-border-color: transparent;
+    -fx-border-radius: 6;
     -fx-cursor: hand;
 }
 
 .navBtn:hover {
-    -fx-background-color: #2E75B6;
-    -fx-text-fill: white;
+    -fx-background-color: #27272A;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #52525B;
+    -fx-border-radius: 6;
 }
 
 .navBtn:pressed,
 .navBtn-active {
-    -fx-background-color: #3B82F6;
-    -fx-text-fill: white;
+    -fx-background-color: #3F3F46;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #A1A1AA;
+    -fx-border-radius: 6;
 }

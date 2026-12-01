@@ -297,8 +297,23 @@ public class LayoutController implements Initializable {
     }
 
     @FXML
-    void navBtnClientPayments(ActionEvent event) {
+    void navBtnClientPayments(ActionEvent event) throws IOException {
         loadView("ClientPayments", "Client Payments Management", paymentsBtn);
+    }
+    
+    @FXML
+    void navBtnInvoices(ActionEvent event) throws IOException {
+        loadView("Invoices", "Invoices Management", invoicesBtn);
+    }
+    
+    @FXML
+    void navBtnWages(ActionEvent event) throws IOException {
+        loadView("Wages", "Wage Payments", wagesBtn);
+    }
+    
+    @FXML
+    void navBtnReports(ActionEvent event) throws IOException{
+        loadView("Reports", "Reports", reportsBtn);
     }
 
     @FXML

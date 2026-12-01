@@ -13,11 +13,11 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane fx:id="quotationPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #F4F6FA;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.QuotationsController">
+<AnchorPane fx:id="quotationPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.QuotationsController">
    <children>
       <VBox prefHeight="720.0" prefWidth="1080.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
-            <Label style="-fx-text-fill: #6B7280;" text="Generate client quotations from cost estimates and track approval status">
+            <Label style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Generate client quotations from cost estimates and track approval status">
                <VBox.margin>
                   <Insets left="24.0" top="12.0" />
                </VBox.margin>
@@ -25,17 +25,17 @@
 
             <HBox prefHeight="668.0" prefWidth="1080.0" spacing="16.0">
                <children>
-                  <VBox prefHeight="644.0" prefWidth="586.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+                  <VBox prefHeight="644.0" prefWidth="586.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
                      <children>
                         <HBox alignment="CENTER_LEFT" prefHeight="58.0" prefWidth="554.0" spacing="12.0">
                            <children>
-                              <TextField fx:id="searchTxtField" onKeyPressed="#pressedSearch" prefHeight="34.0" prefWidth="340.0" promptText="Quotation No (press Enter), e.g. QUO-0001" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                              <TextField fx:id="searchTxtField" onKeyPressed="#pressedSearch" prefHeight="34.0" prefWidth="340.0" promptText="Quotation No (press Enter), e.g. QUO-0001" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
                            </children>
                            <padding>
                               <Insets left="16.0" right="16.0" top="10.0" />
                            </padding>
                         </HBox>
-                        <TableView fx:id="quoteTbl" prefHeight="562.0" prefWidth="554.0">
+                        <TableView fx:id="quoteTbl" prefHeight="562.0" prefWidth="554.0" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-control-inner-background-alt: #09090B; -fx-border-color: #27272A;">
                            <columns>
                               <TableColumn fx:id="colNo" prefWidth="112.0" text="Quotation No" />
                               <TableColumn fx:id="colClient" prefWidth="148.0" text="Client" />
@@ -50,16 +50,16 @@
                      </children>
                   </VBox>
 
-                  <VBox prefHeight="644.0" prefWidth="430.0" spacing="8.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+                  <VBox prefHeight="644.0" prefWidth="430.0" spacing="8.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
                      <children>
                         <VBox spacing="2.0">
                            <children>
-                              <Label fx:id="quoteNoLbl" style="-fx-text-fill: #1F3864;" text="-">
+                              <Label fx:id="quoteNoLbl" style="-fx-text-fill: #FFFFFF;" text="-">
                                  <font>
                                     <Font name="System Bold" size="16.0" />
                                  </font>
                               </Label>
-                              <Label fx:id="clientNameLbl" style="-fx-text-fill: #6B7280;" text="Client Name">
+                              <Label fx:id="clientNameLbl" style="-fx-text-fill: #A1A1AA;" text="Client Name">
                                  <font>
                                     <Font size="13.0" />
                                  </font>
@@ -72,8 +72,8 @@
 
                         <VBox prefHeight="54.0" prefWidth="398.0" spacing="3.0">
                            <children>
-                              <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Estimate" />
-                              <ComboBox fx:id="estimateCombo" prefHeight="32.0" prefWidth="398.0" promptText="Select estimate" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                              <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Estimate" />
+                              <ComboBox fx:id="estimateCombo" prefHeight="32.0" prefWidth="398.0" promptText="Select estimate" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
                            </children>
                            <VBox.margin>
                               <Insets left="16.0" right="16.0" />
@@ -84,14 +84,14 @@
                            <children>
                               <VBox prefHeight="54.0" prefWidth="193.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Profit Margin %" />
-                                    <TextField fx:id="profitTxtField" prefHeight="32.0" prefWidth="193.0" promptText="e.g. 20" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Profit Margin %" />
+                                    <TextField fx:id="profitTxtField" prefHeight="32.0" prefWidth="193.0" promptText="e.g. 20" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
                                  </children>
                               </VBox>
                               <VBox prefHeight="54.0" prefWidth="193.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Discount (Rs.)" />
-                                    <TextField fx:id="discountTxtField" prefHeight="32.0" prefWidth="193.0" promptText="e.g. 0.00" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Discount (Rs.)" />
+                                    <TextField fx:id="discountTxtField" prefHeight="32.0" prefWidth="193.0" promptText="e.g. 0.00" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
                                  </children>
                               </VBox>
                            </children>
@@ -104,14 +104,14 @@
                            <children>
                               <VBox prefHeight="54.0" prefWidth="193.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Quotation Date" />
-                                    <DatePicker fx:id="quotationDatePicker" prefHeight="32.0" prefWidth="193.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Quotation Date" />
+                                    <DatePicker fx:id="quotationDatePicker" prefHeight="32.0" prefWidth="193.0" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
                                  </children>
                               </VBox>
                               <VBox prefHeight="54.0" prefWidth="193.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Valid Until" />
-                                    <DatePicker fx:id="validUntilDatePicker" prefHeight="32.0" prefWidth="193.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Valid Until" />
+                                    <DatePicker fx:id="validUntilDatePicker" prefHeight="32.0" prefWidth="193.0" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
                                  </children>
                               </VBox>
                            </children>
@@ -124,14 +124,14 @@
                            <children>
                               <VBox prefHeight="54.0" prefWidth="193.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Advance Required (Rs.)" />
-                                    <TextField fx:id="advanceTxtField" prefHeight="32.0" prefWidth="193.0" promptText="e.g. 10000.00" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Advance Required (Rs.)" />
+                                    <TextField fx:id="advanceTxtField" prefHeight="32.0" prefWidth="193.0" promptText="e.g. 10000.00" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
                                  </children>
                               </VBox>
                               <VBox prefHeight="54.0" prefWidth="193.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Status" />
-                                    <ComboBox fx:id="statusCombo" prefHeight="32.0" prefWidth="193.0" promptText="Select status" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Status" />
+                                    <ComboBox fx:id="statusCombo" prefHeight="32.0" prefWidth="193.0" promptText="Select status" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
                                  </children>
                               </VBox>
                            </children>
@@ -140,12 +140,12 @@
                            </VBox.margin>
                         </HBox>
 
-                        <VBox prefHeight="76.0" prefWidth="398.0" spacing="4.0" style="-fx-background-color: #F4F6FA; -fx-border-color: #D9DEE7; -fx-background-radius: 8; -fx-border-radius: 8;">
+                        <VBox prefHeight="76.0" prefWidth="398.0" spacing="4.0" style="-fx-background-color: #000000; -fx-border-color: #27272A; -fx-background-radius: 8; -fx-border-radius: 8;">
                            <children>
                               <HBox alignment="CENTER_LEFT" spacing="12.0">
                                  <children>
-                                    <Button mnemonicParsing="false" onAction="#clickCalculateBtn" prefHeight="28.0" prefWidth="140.0" style="-fx-background-color: #2E9E5B; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="CALCULATE TOTAL" />
-                                    <Label fx:id="totalLbl" style="-fx-text-fill: #1F3864;" text="RS.0.00">
+                                    <Button mnemonicParsing="false" onAction="#clickCalculateBtn" prefHeight="28.0" prefWidth="140.0" style="-fx-background-color: #18181B; -fx-text-fill: #4ADE80; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="CALCULATE TOTAL" />
+                                    <Label fx:id="totalLbl" style="-fx-text-fill: #4ADE80;" text="RS.0.00">
                                        <font>
                                           <Font name="System Bold" size="22.0" />
                                        </font>
@@ -161,7 +161,7 @@
                            </padding>
                         </VBox>
 
-                        <Button mnemonicParsing="false" onAction="#clickSaveBtn" prefHeight="36.0" prefWidth="398.0" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-background-color: #2E75B6; -fx-background-radius: 6; -fx-cursor: hand;" text="SAVE QUOTATION">
+                        <Button mnemonicParsing="false" onAction="#clickSaveBtn" prefHeight="36.0" prefWidth="398.0" style="-fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-background-color: #27272A; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="SAVE QUOTATION">
                            <VBox.margin>
                               <Insets left="16.0" right="16.0" top="2.0" />
                            </VBox.margin>
@@ -169,15 +169,15 @@
 
                         <HBox alignment="CENTER" prefHeight="38.0" prefWidth="398.0" spacing="10.0">
                            <children>
-                              <Button mnemonicParsing="false" onAction="#clickMarkAccepted" prefHeight="34.0" prefWidth="194.0" style="-fx-font-weight: bold; -fx-text-fill: white; -fx-background-color: #2E9E5B; -fx-background-radius: 6; -fx-cursor: hand;" text="Mark Accepted" />
-                              <Button mnemonicParsing="false" onAction="#clickMarkReject" prefHeight="34.0" prefWidth="194.0" style="-fx-background-radius: 6; -fx-font-weight: bold; -fx-background-color: #C0392B; -fx-text-fill: white; -fx-cursor: hand;" text="Mark Reject" />
+                              <Button mnemonicParsing="false" onAction="#clickMarkAccepted" prefHeight="34.0" prefWidth="194.0" style="-fx-font-weight: bold; -fx-text-fill: #4ADE80; -fx-border-color: #27272A; -fx-background-color: #18181B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Mark Accepted" />
+                              <Button mnemonicParsing="false" onAction="#clickMarkReject" prefHeight="34.0" prefWidth="194.0" style="-fx-background-radius: 6; -fx-border-radius: 6; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-background-color: #18181B; -fx-text-fill: #F87171; -fx-cursor: hand;" text="Mark Reject" />
                            </children>
                            <VBox.margin>
                               <Insets left="16.0" right="16.0" />
                            </VBox.margin>
                         </HBox>
 
-                        <Button mnemonicParsing="false" onAction="#clickCleanBtn" prefHeight="34.0" prefWidth="398.0" style="-fx-background-color: white; -fx-text-fill: black; -fx-font-weight: bold; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Clear Form">
+                        <Button mnemonicParsing="false" onAction="#clickCleanBtn" prefHeight="34.0" prefWidth="398.0" style="-fx-background-color: #000000; -fx-text-fill: #A1A1AA; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Clear Form">
                            <VBox.margin>
                               <Insets left="16.0" right="16.0" />
                            </VBox.margin>

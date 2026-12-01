@@ -12,28 +12,28 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.LoginController">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.LoginController">
    <center>
       <HBox prefHeight="720.0" prefWidth="1280.0" BorderPane.alignment="CENTER">
          <children>
             <!-- Left Brand Panel -->
-            <AnchorPane prefHeight="720.0" prefWidth="580.0" style="-fx-background-color: #1F3864;">
+            <AnchorPane prefHeight="720.0" prefWidth="580.0" style="-fx-background-color: #09090B; -fx-border-color: transparent #27272A transparent transparent; -fx-border-width: 0 1 0 0;">
                <children>
                   <VBox alignment="CENTER_LEFT" layoutX="72.0" layoutY="205.0" prefHeight="310.0" prefWidth="436.0" spacing="12.0">
                      <children>
-                        <Text fill="#60A5FA" strokeType="OUTSIDE" strokeWidth="0.0" text="WORKSHOP MANAGEMENT SYSTEM" wrappingWidth="436.0">
+                        <Text fill="#A1A1AA" strokeType="OUTSIDE" strokeWidth="0.0" text="WORKSHOP MANAGEMENT SYSTEM" wrappingWidth="436.0">
                            <font>
                               <Font name="System Bold" size="12.0" />
                            </font>
                         </Text>
 
-                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Gajanayake Engineering Works" wrappingWidth="436.0">
+                        <Text fill="#FFFFFF" strokeType="OUTSIDE" strokeWidth="0.0" text="Gajanayake Engineering Works" wrappingWidth="436.0">
                            <font>
                               <Font name="System Bold" size="26.0" />
                            </font>
                         </Text>
 
-                        <Text fill="#CBD5E1" strokeType="OUTSIDE" strokeWidth="0.0" text="Streamlined fabrication operations, inventory control, job tracking, and client billing." wrappingWidth="436.0">
+                        <Text fill="#E4E4E7" strokeType="OUTSIDE" strokeWidth="0.0" text="Streamlined fabrication operations, inventory control, job tracking, and client billing." wrappingWidth="436.0">
                            <font>
                               <Font size="14.5" />
                            </font>
@@ -42,7 +42,7 @@
                            </VBox.margin>
                         </Text>
 
-                        <Text fill="#94A3B8" strokeType="OUTSIDE" strokeWidth="0.0" text="Estimates  •  Materials &amp; Stock  •  Job Orders  •  Payments" wrappingWidth="436.0">
+                        <Text fill="#71717A" strokeType="OUTSIDE" strokeWidth="0.0" text="Estimates  •  Materials &amp; Stock  •  Job Orders  •  Payments" wrappingWidth="436.0">
                            <font>
                               <Font size="12.5" />
                            </font>
@@ -56,17 +56,17 @@
             </AnchorPane>
 
             <!-- Right Sign-In Panel -->
-            <AnchorPane prefHeight="720.0" prefWidth="700.0" style="-fx-background-color: #F4F6FA;">
+            <AnchorPane prefHeight="720.0" prefWidth="700.0" style="-fx-background-color: #000000;">
                <children>
-                  <VBox layoutX="135.0" layoutY="130.0" prefHeight="460.0" prefWidth="430.0" spacing="6.0" style="-fx-background-color: white; -fx-background-radius: 12; -fx-border-color: #D9DEE7; -fx-border-radius: 12; -fx-padding: 32 36 28 36;">
+                  <VBox layoutX="135.0" layoutY="130.0" prefHeight="460.0" prefWidth="430.0" spacing="6.0" style="-fx-background-color: #09090B; -fx-background-radius: 12; -fx-border-color: #27272A; -fx-border-radius: 12; -fx-padding: 32 36 28 36;">
                      <children>
-                        <Text fill="#1F3864" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome back">
+                        <Text fill="#FFFFFF" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome back">
                            <font>
                               <Font name="System Bold" size="24.0" />
                            </font>
                         </Text>
 
-                        <Text fill="#6B7280" strokeType="OUTSIDE" strokeWidth="0.0" text="Sign in to access your workspace">
+                        <Text fill="#A1A1AA" strokeType="OUTSIDE" strokeWidth="0.0" text="Sign in to access your workspace">
                            <font>
                               <Font size="13.0" />
                            </font>
@@ -76,12 +76,12 @@
                         </Text>
 
                         <!-- Username -->
-                        <Text fill="#1F3864" strokeType="OUTSIDE" strokeWidth="0.0" text="Username">
+                        <Text fill="#E4E4E7" strokeType="OUTSIDE" strokeWidth="0.0" text="Username">
                            <font>
                               <Font name="System Bold" size="12.5" />
                            </font>
                         </Text>
-                        <TextField fx:id="usernameTxt" prefHeight="38.0" promptText="Enter username" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 12 0 12;">
+                        <TextField fx:id="usernameTxt" prefHeight="38.0" promptText="Enter username" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 12 0 12;">
                            <font>
                               <Font size="13.5" />
                            </font>
@@ -93,24 +93,24 @@
                         <!-- Password -->
                         <HBox alignment="CENTER_LEFT">
                            <children>
-                              <Text fill="#1F3864" strokeType="OUTSIDE" strokeWidth="0.0" text="Password">
+                              <Text fill="#E4E4E7" strokeType="OUTSIDE" strokeWidth="0.0" text="Password">
                                  <font>
                                     <Font name="System Bold" size="12.5" />
                                  </font>
                               </Text>
                               <HBox HBox.hgrow="ALWAYS" />
-                              <Button fx:id="showPasswordBtn" mnemonicParsing="false" onAction="#clickShowBtn" style="-fx-background-color: transparent; -fx-text-fill: #2E75B6; -fx-font-weight: bold; -fx-font-size: 11.5px; -fx-cursor: hand; -fx-padding: 0;" text="SHOW" />
+                              <Button fx:id="showPasswordBtn" mnemonicParsing="false" onAction="#clickShowBtn" style="-fx-background-color: transparent; -fx-text-fill: #A1A1AA; -fx-font-weight: bold; -fx-font-size: 11.5px; -fx-cursor: hand; -fx-padding: 0;" text="SHOW" />
                            </children>
                         </HBox>
 
                         <StackPane prefHeight="38.0">
                            <children>
-                              <TextField fx:id="showPassTxtField" prefHeight="38.0" promptText="Enter password" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 12 0 12;">
+                              <TextField fx:id="showPassTxtField" prefHeight="38.0" promptText="Enter password" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 12 0 12;">
                                  <font>
                                     <Font size="13.5" />
                                  </font>
                               </TextField>
-                              <PasswordField fx:id="passwordTxt" prefHeight="38.0" promptText="Enter password" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 12 0 12;">
+                              <PasswordField fx:id="passwordTxt" prefHeight="38.0" promptText="Enter password" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 12 0 12;">
                                  <font>
                                     <Font size="13.5" />
                                  </font>
@@ -119,14 +119,14 @@
                         </StackPane>
 
                         <!-- Sign In Button -->
-                        <Button fx:id="loginBtn" maxWidth="Infinity" mnemonicParsing="false" onAction="#clickLogingBtn" prefHeight="40.0" style="-fx-background-color: #2E75B6; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 13.5px; -fx-background-radius: 6; -fx-cursor: hand;" text="Sign In">
+                        <Button fx:id="loginBtn" maxWidth="Infinity" mnemonicParsing="false" onAction="#clickLogingBtn" prefHeight="40.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-border-color: #52525B; -fx-border-radius: 6; -fx-font-weight: bold; -fx-font-size: 13.5px; -fx-background-radius: 6; -fx-cursor: hand;" text="Sign In">
                            <VBox.margin>
                               <Insets top="18.0" />
                            </VBox.margin>
                         </Button>
 
                         <!-- Status Message -->
-                        <Text fx:id="loginStatusLabel" fill="#D64545" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="358.0">
+                        <Text fx:id="loginStatusLabel" fill="#F87171" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="358.0">
                            <font>
                               <Font size="12.0" />
                            </font>

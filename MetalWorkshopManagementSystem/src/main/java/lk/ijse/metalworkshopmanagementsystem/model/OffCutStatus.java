@@ -3,7 +3,7 @@ package lk.ijse.metalworkshopmanagementsystem.model;
 public enum OffCutStatus {
     
     AVAILABLE("Available"),
-    DISCARD("Discard"),
+    DISCARDED("Discarded"),
     USED("Used");
 
     private final String label;

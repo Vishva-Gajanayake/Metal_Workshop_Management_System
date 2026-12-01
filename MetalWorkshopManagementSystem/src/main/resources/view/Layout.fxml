@@ -3,6 +3,8 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
@@ -11,13 +13,13 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.LayoutController">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.LayoutController">
    <left>
-      <AnchorPane prefHeight="720.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+      <AnchorPane prefHeight="727.0" prefWidth="200.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
          <children>
-            <VBox alignment="TOP_CENTER" prefHeight="720.0" prefWidth="200.0" style="-fx-background-color: #1F3864;" AnchorPane.bottomAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <VBox alignment="TOP_CENTER" layoutY="44.0" prefHeight="762.0" prefWidth="200.0" style="-fx-background-color: #09090B; -fx-border-color: transparent #27272A transparent transparent; -fx-border-width: 0 1 0 0;" AnchorPane.bottomAnchor="0.0" AnchorPane.topAnchor="0.0">
                <children>
-                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Gajanayake">
+                  <Text fill="#FFFFFF" strokeType="OUTSIDE" strokeWidth="0.0" text="Gajanayake">
                      <font>
                         <Font name="System Bold" size="15.0" />
                      </font>
@@ -25,7 +27,7 @@
                         <Insets left="50.0" top="7.0" />
                      </VBox.margin>
                   </Text>
-                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Engineering Works">
+                  <Text fill="#A1A1AA" strokeType="OUTSIDE" strokeWidth="0.0" text="Engineering Works">
                      <VBox.margin>
                         <Insets left="53.0" />
                      </VBox.margin>
@@ -33,7 +35,7 @@
                         <Font size="10.0" />
                      </font>
                   </Text>
-                  <Button fx:id="dashboardBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnDashboard" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Dashboard" textFill="WHITE">
+                  <Button fx:id="dashboardBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnDashboard" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Dashboard">
                      <VBox.margin>
                         <Insets left="15.0" top="14.0" />
                      </VBox.margin>
@@ -41,7 +43,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="clientsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnClients" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Clients" textFill="WHITE">
+                  <Button fx:id="clientsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnClients" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Clients">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -49,7 +51,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="inquiriesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnInquiries" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Inquiries" textFill="WHITE">
+                  <Button fx:id="inquiriesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnInquiries" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Inquiries">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -57,7 +59,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="EstimatorBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnEstimator" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Estimator" textFill="WHITE">
+                  <Button fx:id="EstimatorBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnEstimator" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Estimator">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -65,7 +67,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="quotationsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnQuotations" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Quotations" textFill="WHITE">
+                  <Button fx:id="quotationsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnQuotations" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Quotations">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -73,7 +75,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="jobOrdersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnJobOrders" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Job Orders" textFill="WHITE">
+                  <Button fx:id="jobOrdersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnJobOrders" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Job Orders">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -81,7 +83,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="tasksBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnTasks" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Tasks" textFill="WHITE">
+                  <Button fx:id="tasksBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnTasks" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Tasks">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -89,7 +91,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="materialStockBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnMaterialStock" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Material &amp; Stock" textFill="WHITE">
+                  <Button fx:id="materialStockBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnMaterialStock" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Material &amp; Stock">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -97,7 +99,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="goodsReceivedBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnGoodsReceived" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Goods Received" textFill="WHITE">
+                  <Button fx:id="goodsReceivedBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnGoodsReceived" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Goods Received">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -105,7 +107,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="offCutsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnOffCut" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Off-Cuts" textFill="WHITE">
+                  <Button fx:id="offCutsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnOffCut" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Off-Cuts">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -113,7 +115,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="suppliersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnSuppliers" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Suppliers" textFill="WHITE">
+                  <Button fx:id="suppliersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnSuppliers" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Suppliers">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -121,7 +123,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="serviceCategoriesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnServiceCategories" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Service Categories" textFill="WHITE">
+                  <Button fx:id="serviceCategoriesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnServiceCategories" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Service Categories">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -129,7 +131,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="workersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnWorkers" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Workers" textFill="WHITE">
+                  <Button fx:id="workersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnWorkers" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Workers">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -137,7 +139,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="attendanceBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnAttendance" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Attendance" textFill="WHITE">
+                  <Button fx:id="attendanceBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnAttendance" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Attendance">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -145,7 +147,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="wageAdvancesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnWageAdvances" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Wage Advances" textFill="WHITE">
+                  <Button fx:id="wageAdvancesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnWageAdvances" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Wage Advances">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -153,7 +155,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="wagesBtn" alignment="TOP_LEFT" mnemonicParsing="false" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Wages" textFill="WHITE">
+                  <Button fx:id="wagesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnWages" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Wages">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -161,7 +163,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="paymentsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnClientPayments" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Payments" textFill="WHITE">
+                  <Button fx:id="paymentsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnClientPayments" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Payments">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -169,7 +171,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="invoicesBtn" alignment="TOP_LEFT" mnemonicParsing="false" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Invoices" textFill="WHITE">
+                  <Button fx:id="invoicesBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnInvoices" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Invoices">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -177,7 +179,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="reportsBtn" alignment="TOP_LEFT" mnemonicParsing="false" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Reports" textFill="WHITE">
+                  <Button fx:id="reportsBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnReports" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Reports">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -185,7 +187,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="usersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnUsers" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Users" textFill="WHITE">
+                  <Button fx:id="usersBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnUsers" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Users">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -193,7 +195,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="backupRestoreBtn" alignment="TOP_LEFT" mnemonicParsing="false" prefHeight="26.0" prefWidth="184.0" styleClass="navBtn" text="Backup &amp; Restore" textFill="WHITE">
+                  <Button fx:id="backupRestoreBtn" alignment="TOP_LEFT" mnemonicParsing="false" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Backup &amp; Restore">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>
@@ -202,14 +204,6 @@
                      </font>
                   </Button>
                   <Region VBox.vgrow="ALWAYS" />
-                  <Button fx:id="logoutBtn" alignment="CENTER" mnemonicParsing="false" onAction="#clickLogoutBtn" prefHeight="30.0" prefWidth="170.0" style="-fx-background-color: #2E75B6; -fx-background-radius: 6; -fx-font-weight: bold; -fx-cursor: hand;" text="Logout" textFill="WHITE">
-                     <VBox.margin>
-                        <Insets bottom="12.0" left="15.0" top="8.0" />
-                     </VBox.margin>
-                     <font>
-                        <Font size="13.0" />
-                     </font>
-                  </Button>
                </children>
                <padding>
                   <Insets right="15.0" />
@@ -222,29 +216,48 @@
       </AnchorPane>
    </left>
    <center>
-      <AnchorPane fx:id="mainPane" prefHeight="660.0" prefWidth="1080.0" BorderPane.alignment="CENTER">
+      <AnchorPane fx:id="mainPane" prefHeight="660.0" prefWidth="1080.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
          <BorderPane.margin>
             <Insets />
          </BorderPane.margin>
       </AnchorPane>
    </center>
    <top>
-      <VBox alignment="CENTER_LEFT" prefHeight="60.0" prefWidth="1080.0" style="-fx-background-color: #1F3864; -fx-border-color: transparent transparent #2B4C85 transparent; -fx-border-width: 0 0 1 0;" BorderPane.alignment="CENTER">
+      <VBox alignment="CENTER_LEFT" prefHeight="60.0" prefWidth="1080.0" style="-fx-background-color: #09090B; -fx-border-color: transparent transparent #27272A transparent; -fx-border-width: 0 0 1 0;" BorderPane.alignment="CENTER">
          <children>
             <HBox alignment="CENTER_LEFT" prefHeight="60.0" prefWidth="1080.0">
                <children>
-                  <Text fx:id="headerTxt" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-size: 21; -fx-font-weight: bold;" text="Dashboard" wrappingWidth="620.0">
+                  <Text fx:id="headerTxt" fill="#FFFFFF" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-size: 21; -fx-font-weight: bold;" text="Dashboard" wrappingWidth="620.0">
                      <font>
                         <Font name="Calibri" size="25.0" />
                      </font>
                   </Text>
                   <Region HBox.hgrow="ALWAYS" />
-                  <HBox alignment="CENTER_LEFT" spacing="8.0" style="-fx-background-color: #2A477A; -fx-background-radius: 20; -fx-padding: 5 14 5 6;">
+                  <HBox alignment="CENTER_LEFT" spacing="8.0" style="-fx-background-color: #18181B; -fx-border-color: #27272A; -fx-background-radius: 20; -fx-border-radius: 20; -fx-padding: 5 14 5 6;">
                      <children>
-                        <Label fx:id="userInitialLbl" alignment="CENTER" minHeight="28.0" minWidth="28.0" prefHeight="28.0" prefWidth="28.0" style="-fx-background-color: #2E75B6; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 12px; -fx-background-radius: 14;" text="O" />
-                        <Label fx:id="loggedUserLbl" style="-fx-text-fill: white; -fx-font-size: 13px; -fx-font-weight: bold;" text="Owner" />
+                        <Label fx:id="userInitialLbl" alignment="CENTER" minHeight="28.0" minWidth="28.0" prefHeight="28.0" prefWidth="28.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 12px; -fx-background-radius: 14;" text="O" />
+                        <Label fx:id="loggedUserLbl" style="-fx-text-fill: #FAFAFA; -fx-font-size: 13px; -fx-font-weight: bold;" text="Owner" />
                      </children>
                   </HBox>
+                  <Button fx:id="logoutBtn" alignment="CENTER" mnemonicParsing="false" onAction="#clickLogoutBtn" prefHeight="30.0" prefWidth="30.0" style="-fx-background-color: #18181B; -fx-text-fill: #FAFAFA; -fx-border-color: #3F3F46; -fx-background-radius: 6; -fx-border-radius: 6; -fx-font-weight: bold; -fx-cursor: hand;">
+                     <font>
+                        <Font size="13.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets left="15.0" />
+                     </HBox.margin>
+                     <graphic>
+                        <VBox>
+                           <children>
+                              <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" style="-fx-scale-x: 0.5; -fx-scale-y: 0.5;">
+                                 <image>
+                                    <Image url="@../images/logout2.png" />
+                                 </image>
+                              </ImageView>
+                           </children>
+                        </VBox>
+                     </graphic>
+                  </Button>
                </children>
                <padding>
                   <Insets left="20.0" right="24.0" />

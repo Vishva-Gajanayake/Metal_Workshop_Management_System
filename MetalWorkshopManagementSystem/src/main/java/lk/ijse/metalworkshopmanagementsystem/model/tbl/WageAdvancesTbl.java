@@ -3,11 +3,12 @@ package lk.ijse.metalworkshopmanagementsystem.model.tbl;
 import java.time.LocalDate;
 
 public class WageAdvancesTbl {
-    
+
     private String advancesId;
     private String worker;
     private LocalDate advanceDate;
     private Double amount;
+    private String reason;
 
     public WageAdvancesTbl() {
     }
@@ -17,6 +18,14 @@ public class WageAdvancesTbl {
         this.worker = worker;
         this.advanceDate = advanceDate;
         this.amount = amount;
+    }
+
+    public WageAdvancesTbl(String advancesId, String worker, LocalDate advanceDate, Double amount, String reason) {
+        this.advancesId = advancesId;
+        this.worker = worker;
+        this.advanceDate = advanceDate;
+        this.amount = amount;
+        this.reason = reason;
     }
 
     public String getAdvancesId() {
@@ -51,8 +60,16 @@ public class WageAdvancesTbl {
         this.amount = amount;
     }
 
+    public String getReason() {
+        return reason;
+    }
+
+    public void setReason(String reason) {
+        this.reason = reason;
+    }
+
     @Override
     public String toString() {
-        return "WageAdvancesTbl{" + "advancesId=" + advancesId + ", worker=" + worker + ", advanceDate=" + advanceDate + ", amount=" + amount + '}';
+        return "WageAdvancesTbl{" + "advancesId=" + advancesId + ", worker=" + worker + ", advanceDate=" + advanceDate + ", amount=" + amount + ", reason=" + reason + '}';
     }
 }

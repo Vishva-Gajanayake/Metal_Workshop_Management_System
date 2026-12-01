@@ -1,0 +1,102 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="stock_level_report" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="bfac6e4f-2ca3-44a6-b45e-25086d8b6ae8">
+	<parameter name="STOCK_FILTER" class="java.lang.String"/>
+	<parameter name="REPORT_TITLE" class="java.lang.String"/>
+	<query language="sql"><![CDATA[SELECT
+            m.material_code,
+            m.material_name,
+            m.unit_of_measure,
+            m.quantity_on_hand,
+            m.reorder_level,
+            m.unit_cost,
+            (m.quantity_on_hand * m.unit_cost) AS stock_value,
+            CASE
+                WHEN m.quantity_on_hand <= m.reorder_level THEN 'LOW STOCK'
+                ELSE 'IN STOCK'
+            END AS stock_status
+        FROM materials m
+        WHERE m.is_active = 1
+          AND ($P{STOCK_FILTER} IS NULL
+               OR $P{STOCK_FILTER} = ''
+               OR $P{STOCK_FILTER} = 'ALL'
+               OR ($P{STOCK_FILTER} = 'LOW_STOCK' AND m.quantity_on_hand <= m.reorder_level))
+        ORDER BY stock_status ASC, m.material_code ASC]]></query>
+	<field name="material_code" class="java.lang.String"/>
+	<field name="material_name" class="java.lang.String"/>
+	<field name="unit_of_measure" class="java.lang.String"/>
+	<field name="quantity_on_hand" class="java.math.BigDecimal"/>
+	<field name="reorder_level" class="java.math.BigDecimal"/>
+	<field name="unit_cost" class="java.math.BigDecimal"/>
+	<field name="stock_value" class="java.math.BigDecimal"/>
+	<field name="stock_status" class="java.lang.String"/>
+	<variable name="TOTAL_STOCK_VALUE" calculation="Sum" class="java.math.BigDecimal">
+		<expression><![CDATA[$F{stock_value}]]></expression>
+	</variable>
+	<title height="56" splitType="Stretch">
+		<element kind="staticText" uuid="a6c37c63-b01e-44c4-ad09-a877d8f79ba5" x="0" y="0" width="555" height="24" fontSize="16.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[Gajanayake Engineering Works]]></text>
+		</element>
+		<element kind="textField" uuid="8ea8d797-cca9-42cd-b6f9-ac8e2c7311fc" x="0" y="24" width="380" height="20" fontSize="12.0" bold="true" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{REPORT_TITLE}]]></expression>
+		</element>
+		<element kind="textField" uuid="1ad54e46-9b89-4b42-9e46-ab7734c88afb" x="380" y="24" width="175" height="20" fontSize="10.0" pattern="yyyy-MM-dd HH:mm" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+	</title>
+	<columnHeader height="24" splitType="Stretch">
+		<element kind="staticText" uuid="dc745afb-0587-4be2-965e-668d0cb6d2ff" x="0" y="0" width="65" height="24" fontSize="9.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[Code]]></text>
+		</element>
+		<element kind="staticText" uuid="f8ee46b6-a42b-4e7e-b9c3-5103be43dd33" x="65" y="0" width="145" height="24" fontSize="9.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[Material Name]]></text>
+		</element>
+		<element kind="staticText" uuid="08b786c2-96c9-4d4c-9837-22709886d975" x="210" y="0" width="50" height="24" fontSize="9.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[Unit]]></text>
+		</element>
+		<element kind="staticText" uuid="7bbd66c9-f070-4d2b-ac93-b9611a1f3538" x="260" y="0" width="65" height="24" fontSize="9.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<text><![CDATA[On Hand]]></text>
+		</element>
+		<element kind="staticText" uuid="349d1f8a-1607-4f40-b7dc-a0366287e6c3" x="325" y="0" width="65" height="24" fontSize="9.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<text><![CDATA[Reorder]]></text>
+		</element>
+		<element kind="staticText" uuid="9d1435e9-c67a-4a86-89f3-5a4398d045e6" x="390" y="0" width="85" height="24" fontSize="9.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<text><![CDATA[Value (Rs.)]]></text>
+		</element>
+		<element kind="staticText" uuid="48e2ddf9-5d25-4bf7-aef6-7d9b8b806f3c" x="475" y="0" width="80" height="24" fontSize="9.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Status]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<element kind="textField" uuid="bf6f3adf-4e12-49d9-bd2e-c83b81ff4e2e" x="0" y="0" width="65" height="20" fontSize="9.0" blankWhenNull="true" vTextAlign="Middle">
+				<expression><![CDATA[$F{material_code}]]></expression>
+			</element>
+			<element kind="textField" uuid="dce4d2db-8c81-4d5c-a36f-bc50d8eb2f8e" x="65" y="0" width="145" height="20" fontSize="9.0" blankWhenNull="true" vTextAlign="Middle">
+				<expression><![CDATA[$F{material_name}]]></expression>
+			</element>
+			<element kind="textField" uuid="e2ca0414-06b6-4479-842b-a40032a84417" x="210" y="0" width="50" height="20" fontSize="9.0" blankWhenNull="true" vTextAlign="Middle">
+				<expression><![CDATA[$F{unit_of_measure}]]></expression>
+			</element>
+			<element kind="textField" uuid="b6566177-ba67-4857-8d3f-b7aab61dac22" x="260" y="0" width="65" height="20" fontSize="9.0" pattern="#,##0.###" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{quantity_on_hand}]]></expression>
+			</element>
+			<element kind="textField" uuid="c597fc3b-8a55-4671-9248-66a069b48138" x="325" y="0" width="65" height="20" fontSize="9.0" pattern="#,##0.###" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{reorder_level}]]></expression>
+			</element>
+			<element kind="textField" uuid="21eb2fc7-4760-418b-9f75-623f62128497" x="390" y="0" width="85" height="20" fontSize="9.0" pattern="#,##0.00" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{stock_value}]]></expression>
+			</element>
+			<element kind="textField" uuid="f622bee6-2a61-4dd4-8175-5f83a120147d" x="475" y="0" width="80" height="20" fontSize="9.0" bold="true" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{stock_status}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<summary height="32" splitType="Stretch">
+		<element kind="staticText" uuid="39c8f3a8-539b-4f36-b230-3d30d5dd37ca" x="260" y="6" width="130" height="20" fontSize="10.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<text><![CDATA[Total Stock Value:]]></text>
+		</element>
+		<element kind="textField" uuid="ed40c635-38af-4bbb-a280-53b14cd178ca" x="390" y="6" width="165" height="20" fontSize="10.0" pattern="#,##0.00" bold="true" blankWhenNull="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$V{TOTAL_STOCK_VALUE}]]></expression>
+		</element>
+	</summary>
+</jasperReport>

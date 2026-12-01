@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+              name="material_usage_waste_report" pageWidth="595" pageHeight="842" columnWidth="555"
+              leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+
+    <parameter name="DATE_FROM" class="java.sql.Date"/>
+    <parameter name="DATE_TO" class="java.sql.Date"/>
+    <parameter name="REPORT_TITLE" class="java.lang.String"/>
+
+    <queryString>
+        <![CDATA[
+        SELECT
+            m.material_code,
+            m.material_name,
+            m.unit_of_measure,
+            COALESCE(SUM(jm.qty_used), 0) AS qty_used,
+            COALESCE(SUM(jm.qty_used * jm.unit_cost), 0) AS used_cost
+        FROM job_materials jm
+        INNER JOIN materials m ON jm.material_id = m.material_id
+        GROUP BY m.material_id, m.material_code, m.material_name, m.unit_of_measure
+        ORDER BY m.material_code ASC
+        ]]>
+    </queryString>
+
+    <field name="material_code" class="java.lang.String"/>
+    <field name="material_name" class="java.lang.String"/>
+    <field name="unit_of_measure" class="java.lang.String"/>
+    <field name="qty_used" class="java.math.BigDecimal"/>
+    <field name="used_cost" class="java.math.BigDecimal"/>
+
+    <title>
+        <band height="40">
+            <textField isBlankWhenNull="true">
+                <reportElement x="0" y="0" width="555" height="30"/>
+                <textFieldExpression><![CDATA[$P{REPORT_TITLE}]]></textFieldExpression>
+            </textField>
+        </band>
+    </title>
+
+    <detail>
+        <band height="24">
+            <textField isBlankWhenNull="true">
+                <reportElement x="0" y="0" width="90" height="20"/>
+                <textFieldExpression><![CDATA[$F{material_code}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true">
+                <reportElement x="90" y="0" width="200" height="20"/>
+                <textFieldExpression><![CDATA[$F{material_name}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true">
+                <reportElement x="290" y="0" width="80" height="20"/>
+                <textFieldExpression><![CDATA[$F{unit_of_measure}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true">
+                <reportElement x="370" y="0" width="90" height="20"/>
+                <textFieldExpression><![CDATA[$F{qty_used}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true">
+                <reportElement x="460" y="0" width="95" height="20"/>
+                <textFieldExpression><![CDATA[$F{used_cost}]]></textFieldExpression>
+            </textField>
+        </band>
+    </detail>
+
+</jasperReport>

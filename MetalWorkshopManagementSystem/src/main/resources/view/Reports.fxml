@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="reportsPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.ReportsController">
+   <children>
+      <!-- Top Subtitle -->
+      <Label fx:id="subtitleLbl" layoutX="24.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Jasper Reports - preview or export as PDF" />
+
+      <!-- ==================== ROW 1 ==================== -->
+
+      <!-- Card 1: Quotation -->
+      <AnchorPane layoutX="24.0" layoutY="42.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <children>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Quotation" />
+            <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Printable PDF quotation for a client" />
+
+            <Label layoutX="20.0" layoutY="70.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Parameter" />
+            <ComboBox fx:id="quotationCombo" layoutX="20.0" layoutY="90.0" prefHeight="36.0" prefWidth="292.0" promptText="Select quotation" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <Button fx:id="previewQuotationBtn" layoutX="20.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickPreviewQuotation" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Preview" />
+            <Button fx:id="exportQuotationBtn" layoutX="172.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickExportQuotation" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #000000; -fx-text-fill: #E4E4E7; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Export PDF" />
+         </children>
+      </AnchorPane>
+
+      <!-- Card 2: Invoice / Receipt -->
+      <AnchorPane layoutX="374.0" layoutY="42.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <children>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Invoice / Receipt" />
+            <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="PDF invoice with payments received" />
+
+            <Label layoutX="20.0" layoutY="70.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Parameter" />
+            <ComboBox fx:id="invoiceCombo" layoutX="20.0" layoutY="90.0" prefHeight="36.0" prefWidth="292.0" promptText="Select invoice" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <Button fx:id="previewInvoiceBtn" layoutX="20.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickPreviewInvoice" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Preview" />
+            <Button fx:id="exportInvoiceBtn" layoutX="172.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickExportInvoice" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #000000; -fx-text-fill: #E4E4E7; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Export PDF" />
+         </children>
+      </AnchorPane>
+
+      <!-- Card 3: Stock Level Report -->
+      <AnchorPane layoutX="724.0" layoutY="42.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <children>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Stock Level Report" />
+            <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Current stock with low-stock highlight" />
+
+            <Label layoutX="20.0" layoutY="70.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Parameter" />
+            <ComboBox fx:id="stockLevelCombo" layoutX="20.0" layoutY="90.0" prefHeight="36.0" prefWidth="292.0" promptText="All materials" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <Button fx:id="previewStockBtn" layoutX="20.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickPreviewStock" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Preview" />
+            <Button fx:id="exportStockBtn" layoutX="172.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickExportStock" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #000000; -fx-text-fill: #E4E4E7; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Export PDF" />
+         </children>
+      </AnchorPane>
+
+      <!-- ==================== ROW 2 ==================== -->
+
+      <!-- Card 4: Material Usage and Waste -->
+      <AnchorPane layoutX="24.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <children>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Material Usage and Waste" />
+            <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Issued material vs off-cuts reused" />
+
+            <Label layoutX="20.0" layoutY="70.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Parameter" />
+            <ComboBox fx:id="materialUsageCombo" layoutX="20.0" layoutY="90.0" prefHeight="36.0" prefWidth="292.0" promptText="Date range" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <Button fx:id="previewMaterialUsageBtn" layoutX="20.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickPreviewMaterialUsage" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Preview" />
+            <Button fx:id="exportMaterialUsageBtn" layoutX="172.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickExportMaterialUsage" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #000000; -fx-text-fill: #E4E4E7; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Export PDF" />
+         </children>
+      </AnchorPane>
+
+      <!-- Card 5: Job Status Report -->
+      <AnchorPane layoutX="374.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <children>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Job Status Report" />
+            <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="All jobs with stage and balance" />
+
+            <Label layoutX="20.0" layoutY="70.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Parameter" />
+            <ComboBox fx:id="jobStatusCombo" layoutX="20.0" layoutY="90.0" prefHeight="36.0" prefWidth="292.0" promptText="Status filter" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <Button fx:id="previewJobStatusBtn" layoutX="20.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickPreviewJobStatus" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Preview" />
+            <Button fx:id="exportJobStatusBtn" layoutX="172.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickExportJobStatus" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #000000; -fx-text-fill: #E4E4E7; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Export PDF" />
+         </children>
+      </AnchorPane>
+
+      <!-- Card 6: Worker Wage Ledger -->
+      <AnchorPane layoutX="724.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <children>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Worker Wage Ledger" />
+            <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Attendance, advances and wages" />
+
+            <Label layoutX="20.0" layoutY="70.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Parameter" />
+            <ComboBox fx:id="workerWageCombo" layoutX="20.0" layoutY="90.0" prefHeight="36.0" prefWidth="292.0" promptText="Worker + period" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <Button fx:id="previewWorkerWageBtn" layoutX="20.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickPreviewWorkerWage" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Preview" />
+            <Button fx:id="exportWorkerWageBtn" layoutX="172.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickExportWorkerWage" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #000000; -fx-text-fill: #E4E4E7; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Export PDF" />
+         </children>
+      </AnchorPane>
+
+      <!-- ==================== ROW 3 ==================== -->
+
+      <!-- Card 7: Monthly Financial Summary -->
+      <AnchorPane layoutX="24.0" layoutY="486.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <children>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Monthly Financial Summary" />
+            <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Revenue, cost and profit" />
+
+            <Label layoutX="20.0" layoutY="70.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Parameter" />
+            <ComboBox fx:id="monthlySummaryCombo" layoutX="20.0" layoutY="90.0" prefHeight="36.0" prefWidth="292.0" promptText="Month" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <Button fx:id="previewMonthlySummaryBtn" layoutX="20.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickPreviewMonthlySummary" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Preview" />
+            <Button fx:id="exportMonthlySummaryBtn" layoutX="172.0" layoutY="146.0" mnemonicParsing="false" onAction="#clickExportMonthlySummary" prefHeight="36.0" prefWidth="140.0" style="-fx-background-color: #000000; -fx-text-fill: #E4E4E7; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Export PDF" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

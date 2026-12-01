@@ -13,19 +13,19 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane fx:id="workersPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #F4F6FA;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.WorkersController">
+<AnchorPane fx:id="workersPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.WorkersController">
    <children>
       <VBox prefHeight="720.0" prefWidth="1080.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
-            <Label style="-fx-text-fill: #6B7280;" text="Manage workshop workers, daily wages, and linked accounts">
+            <Label style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Manage workshop workers, daily wages, and linked accounts">
                <VBox.margin>
                   <Insets left="24.0" top="12.0" />
                </VBox.margin>
             </Label>
 
-            <VBox prefHeight="314.0" prefWidth="1032.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+            <VBox prefHeight="314.0" prefWidth="1032.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
                <children>
-                  <Label style="-fx-text-fill: #1F3864;" text="Worker Details">
+                  <Label style="-fx-text-fill: #FFFFFF;" text="Worker Details">
                      <font>
                         <Font name="System Bold" size="15.0" />
                      </font>
@@ -39,8 +39,8 @@
                            <children>
                               <VBox prefHeight="62.0" prefWidth="480.0" spacing="4.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Full Name" />
-                                    <TextField fx:id="fullNameTxtField" prefHeight="34.0" prefWidth="470.0" promptText="Enter full name" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Full Name" />
+                                    <TextField fx:id="fullNameTxtField" prefHeight="34.0" prefWidth="470.0" promptText="Enter full name" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
                                  </children>
                                  <VBox.margin>
                                     <Insets left="16.0" right="10.0" />
@@ -50,14 +50,14 @@
                                  <children>
                                     <VBox prefHeight="66.0" prefWidth="240.0" spacing="4.0">
                                        <children>
-                                          <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Role Title" />
-                                          <ComboBox fx:id="roleComboBox" prefHeight="34.0" prefWidth="240.0" promptText="Select role" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                          <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Role Title" />
+                                          <ComboBox fx:id="roleComboBox" prefHeight="34.0" prefWidth="240.0" promptText="Select role" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
                                        </children>
                                     </VBox>
                                     <VBox prefHeight="66.0" prefWidth="228.0" spacing="4.0">
                                        <children>
-                                          <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Join Date" />
-                                          <DatePicker fx:id="joinDatePicker" prefHeight="34.0" prefWidth="228.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                          <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Join Date" />
+                                          <DatePicker fx:id="joinDatePicker" prefHeight="34.0" prefWidth="228.0" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
                                        </children>
                                     </VBox>
                                  </children>
@@ -71,8 +71,8 @@
                            <children>
                               <VBox prefHeight="58.0" prefWidth="480.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Linked User Account" />
-                                    <ComboBox fx:id="userComboBox" prefHeight="32.0" prefWidth="320.0" promptText="Select user account" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Linked User Account" />
+                                    <ComboBox fx:id="userComboBox" prefHeight="32.0" prefWidth="320.0" promptText="Select user account" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
                                  </children>
                                  <VBox.margin>
                                     <Insets left="10.0" right="16.0" />
@@ -80,8 +80,8 @@
                               </VBox>
                               <VBox prefHeight="58.0" prefWidth="480.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Phone" />
-                                    <TextField fx:id="phoneTxtField" prefHeight="32.0" prefWidth="470.0" promptText="e.g. 0771234567" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Phone" />
+                                    <TextField fx:id="phoneTxtField" prefHeight="32.0" prefWidth="470.0" promptText="e.g. 0771234567" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
                                  </children>
                                  <VBox.margin>
                                     <Insets left="10.0" right="16.0" />
@@ -89,8 +89,8 @@
                               </VBox>
                               <VBox prefHeight="58.0" prefWidth="480.0" spacing="3.0">
                                  <children>
-                                    <Label style="-fx-text-fill: #1F3864; -fx-font-weight: bold;" text="Daily Wage (Rs.)" />
-                                    <TextField fx:id="dailyWageTxtField" prefHeight="32.0" prefWidth="470.0" promptText="e.g. 2500.00" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
+                                    <Label style="-fx-text-fill: #E4E4E7; -fx-font-weight: bold;" text="Daily Wage (Rs.)" />
+                                    <TextField fx:id="dailyWageTxtField" prefHeight="32.0" prefWidth="470.0" promptText="e.g. 2500.00" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
                                  </children>
                                  <VBox.margin>
                                     <Insets left="10.0" right="16.0" />
@@ -102,10 +102,10 @@
                   </HBox>
                   <HBox alignment="CENTER_LEFT" prefHeight="54.0" prefWidth="1000.0" spacing="14.0">
                      <children>
-                        <Button fx:id="saveBtn" mnemonicParsing="false" onAction="#clickBtnSave" prefHeight="36.0" prefWidth="120.0" style="-fx-background-color: #2E75B6; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Save Worker" />
-                        <Button fx:id="updateBtn" mnemonicParsing="false" onAction="#clickBtnUpdate" prefHeight="36.0" prefWidth="130.0" style="-fx-background-color: #2E9E5B; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Update Worker" />
-                        <Button fx:id="deleteBtn" mnemonicParsing="false" onAction="#clickBtnDelete" prefHeight="36.0" prefWidth="110.0" style="-fx-background-color: #C0392B; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Delete" />
-                        <Button fx:id="clearBtn" mnemonicParsing="false" onAction="#clickClearBtn" prefHeight="36.0" prefWidth="120.0" style="-fx-background-color: white; -fx-text-fill: black; -fx-font-weight: bold; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Clear Form" />
+                        <Button fx:id="saveBtn" mnemonicParsing="false" onAction="#clickBtnSave" prefHeight="36.0" prefWidth="120.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Save Worker" />
+                        <Button fx:id="updateBtn" mnemonicParsing="false" onAction="#clickBtnUpdate" prefHeight="36.0" prefWidth="130.0" style="-fx-background-color: #18181B; -fx-text-fill: #4ADE80; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Update Worker" />
+                        <Button fx:id="deleteBtn" mnemonicParsing="false" onAction="#clickBtnDelete" prefHeight="36.0" prefWidth="110.0" style="-fx-background-color: #18181B; -fx-text-fill: #F87171; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Delete" />
+                        <Button fx:id="clearBtn" mnemonicParsing="false" onAction="#clickClearBtn" prefHeight="36.0" prefWidth="120.0" style="-fx-background-color: #000000; -fx-text-fill: #A1A1AA; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Clear Form" />
                      </children>
                      <padding>
                         <Insets left="16.0" />
@@ -117,18 +117,18 @@
                </VBox.margin>
             </VBox>
 
-            <VBox prefHeight="342.0" prefWidth="1032.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+            <VBox prefHeight="342.0" prefWidth="1032.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
                <children>
                   <HBox alignment="CENTER_LEFT" prefHeight="58.0" prefWidth="1000.0" spacing="12.0">
                      <children>
-                        <TextField fx:id="searchTxtField" onKeyPressed="#pressSearchWorker" prefHeight="34.0" prefWidth="300.0" promptText="Worker ID, e.g. W001" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6;" />
-                        <Button fx:id="searchBtn" mnemonicParsing="false" onAction="#clickBtnSearch" prefHeight="34.0" prefWidth="100.0" style="-fx-background-color: #2E75B6; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Search" />
+                        <TextField fx:id="searchTxtField" onKeyPressed="#pressSearchWorker" prefHeight="34.0" prefWidth="300.0" promptText="Worker ID, e.g. W001" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
+                        <Button fx:id="searchBtn" mnemonicParsing="false" onAction="#clickBtnSearch" prefHeight="34.0" prefWidth="100.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Search" />
                      </children>
                      <padding>
                         <Insets left="16.0" right="16.0" top="10.0" />
                      </padding>
                   </HBox>
-                  <TableView fx:id="workerTbl" prefHeight="264.0" prefWidth="1000.0">
+                  <TableView fx:id="workerTbl" prefHeight="264.0" prefWidth="1000.0" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-control-inner-background-alt: #09090B; -fx-border-color: #27272A;">
                      <columns>
                         <TableColumn fx:id="colWorkerId" prefWidth="110.0" text="ID" />
                         <TableColumn fx:id="colName" prefWidth="280.0" text="Name" />

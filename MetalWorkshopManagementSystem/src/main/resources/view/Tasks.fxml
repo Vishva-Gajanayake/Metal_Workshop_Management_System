@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.DatePicker?>
@@ -9,161 +8,67 @@
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.layout.HBox?>
-<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane fx:id="tasksPane" prefHeight="720.0" prefWidth="1080.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.TasksController">
+<AnchorPane fx:id="tasksPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.TasksController">
    <children>
-      <VBox prefHeight="720.0" prefWidth="1080.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+      <!-- Top Subtitle -->
+      <Label fx:id="subtitleLbl" layoutX="24.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Assign tasks and sub-jobs to workers" />
+
+      <!-- ===== Left Section: Search, + New, Tasks Table & Record Count ===== -->
+      <TextField fx:id="searchTaskTxt" layoutX="24.0" layoutY="44.0" onKeyReleased="#searchTasks" prefHeight="38.0" prefWidth="520.0" promptText="Search tasks..." style="-fx-background-color: #09090B; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 8; -fx-border-radius: 8; -fx-padding: 0 16 0 16;">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </TextField>
+
+      <Button fx:id="newTaskBtn" layoutX="562.0" layoutY="44.0" mnemonicParsing="false" onAction="#clickNewTask" prefHeight="38.0" prefWidth="136.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 13px; -fx-border-color: #52525B; -fx-background-radius: 8; -fx-border-radius: 8; -fx-cursor: hand;" text="+ New" />
+
+      <TableView fx:id="tasksTable" layoutX="24.0" layoutY="98.0" onMouseClicked="#selectTaskRow" prefHeight="320.0" prefWidth="674.0" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-control-inner-background-alt: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+         <columns>
+            <TableColumn fx:id="colTask" prefWidth="185.0" text="Task" />
+            <TableColumn fx:id="colJobNo" prefWidth="125.0" text="Job No" />
+            <TableColumn fx:id="colWorker" prefWidth="135.0" text="Worker" />
+            <TableColumn fx:id="colDue" prefWidth="95.0" text="Due" />
+            <TableColumn fx:id="colStatus" prefWidth="132.0" text="Status" />
+         </columns>
+      </TableView>
+
+      <Label fx:id="recordCountLbl" layoutX="24.0" layoutY="430.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Showing 0 of 0 records" />
+
+      <!-- ===== Right Section: Assign Task Form Card ===== -->
+      <AnchorPane layoutX="718.0" layoutY="44.0" prefHeight="492.0" prefWidth="338.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 12; -fx-border-radius: 12;">
          <children>
-            <HBox prefHeight="437.0" prefWidth="1080.0">
-               <children>
-                  <VBox prefHeight="275.0" prefWidth="597.0" style="-fx-border-radius: 10;">
-                     <HBox.margin>
-                        <Insets left="15.0" />
-                     </HBox.margin>
-                     <children>
-                        <HBox prefHeight="79.0" prefWidth="582.0">
-                           <children>
-                              <TextField fx:id="searchTxtField" onKeyPressed="#pressSearchTask" prefHeight="35.0" prefWidth="310.0" style="-fx-background-radius: 30 0 0 30;" />
-                              <Button fx:id="searchBtn" mnemonicParsing="false" onAction="#clickBtnSearch" prefHeight="35.0" prefWidth="46.0" style="-fx-background-radius: 0 30 30 0;" text="search" />
-                              <Button mnemonicParsing="false" prefHeight="46.0" prefWidth="154.0" style="-fx-background-radius: 10; -fx-border-radius: 10;" text="+  NEW">
-                                 <HBox.margin>
-                                    <Insets left="60.0" top="15.0" />
-                                 </HBox.margin>
-                              </Button>
-                           </children>
-                        </HBox>
-                        <TableView prefHeight="251.0" prefWidth="582.0">
-                           <columns>
-                              <TableColumn prefWidth="81.60001569986343" text="Task" />
-                              <TableColumn prefWidth="119.99995422363281" text="Job No" />
-                              <TableColumn prefWidth="107.73330688476562" text="Worker" />
-                              <TableColumn prefWidth="122.93331909179688" text="Due" />
-                              <TableColumn prefWidth="136.0000061035156" text="Status" />
-                           </columns>
-                           <VBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </VBox.margin>
-                        </TableView>
-                        <Label text="Showing 4 of 12 records">
-                           <VBox.margin>
-                              <Insets left="15.0" top="5.0" />
-                           </VBox.margin>
-                        </Label>
-                     </children>
-                  </VBox>
-                  <VBox prefHeight="835.0" prefWidth="450.0" style="-fx-border-color: gray; -fx-border-radius: 10;">
-                     <HBox.margin>
-                        <Insets left="15.0" right="15.0" />
-                     </HBox.margin>
-                     <children>
-                        <Label text="Assign Task">
-                           <font>
-                              <Font name="System Bold" size="15.0" />
-                           </font>
-                           <VBox.margin>
-                              <Insets bottom="5.0" left="10.0" top="15.0" />
-                           </VBox.margin>
-                        </Label>
-                        <VBox prefHeight="55.0" prefWidth="449.0">
-                           <children>
-                              <Label text="Job">
-                                 <font>
-                                    <Font size="14.0" />
-                                 </font>
-                              </Label>
-                              <ComboBox fx:id="jobCombo" prefWidth="150.0" />
-                           </children>
-                           <VBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </VBox.margin>
-                        </VBox>
-                        <VBox prefHeight="55.0" prefWidth="449.0">
-                           <children>
-                              <Label text="Worker">
-                                 <font>
-                                    <Font size="14.0" />
-                                 </font>
-                              </Label>
-                              <ComboBox fx:id="workerCombo" prefWidth="150.0" />
-                           </children>
-                           <VBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </VBox.margin>
-                        </VBox>
-                        <VBox prefHeight="55.0" prefWidth="449.0">
-                           <children>
-                              <Label text="Task Description">
-                                 <font>
-                                    <Font size="14.0" />
-                                 </font>
-                              </Label>
-                              <TextField fx:id="descriptionTxtField" prefHeight="77.0" prefWidth="449.0" style="-fx-background-radius: 10; -fx-border-radius: 10;" />
-                           </children>
-                           <VBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </VBox.margin>
-                        </VBox>
-                        <VBox prefHeight="55.0" prefWidth="449.0">
-                           <children>
-                              <Label text="Due Date">
-                                 <font>
-                                    <Font size="14.0" />
-                                 </font>
-                              </Label>
-                              <DatePicker fx:id="dueDatePicker" />
-                           </children>
-                           <VBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </VBox.margin>
-                        </VBox>
-                        <VBox prefHeight="55.0" prefWidth="449.0">
-                           <children>
-                              <Label text="Status">
-                                 <font>
-                                    <Font size="14.0" />
-                                 </font>
-                              </Label>
-                              <ComboBox fx:id="statusCombo" prefWidth="150.0" />
-                           </children>
-                           <VBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </VBox.margin>
-                        </VBox>
-                        <HBox alignment="CENTER" prefHeight="65.0" prefWidth="449.0">
-                           <children>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="122.0" style="-fx-background-radius: 7; -fx-border-radius: 7;" text="Save">
-                                 <HBox.margin>
-                                    <Insets right="15.0" />
-                                 </HBox.margin>
-                              </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="122.0" style="-fx-background-radius: 7; -fx-border-radius: 7;" text="Update">
-                                 <HBox.margin>
-                                    <Insets />
-                                 </HBox.margin>
-                              </Button>
-                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="122.0" style="-fx-background-radius: 7; -fx-border-radius: 7;" text="Delete">
-                                 <HBox.margin>
-                                    <Insets left="15.0" />
-                                 </HBox.margin>
-                              </Button>
-                           </children>
-                        </HBox>
-                        <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="449.0" style="-fx-background-radius: 7; -fx-border-radius: 7;" text="Clear Form">
-                           <VBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </VBox.margin>
-                        </Button>
-                     </children>
-                  </VBox>
-               </children>
-               <VBox.margin>
-                  <Insets bottom="10.0" top="15.0" />
-               </VBox.margin>
-            </HBox>
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px; -fx-font-weight: bold;" text="Assign Task" />
+
+            <!-- Job -->
+            <Label layoutX="20.0" layoutY="54.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Job" />
+            <ComboBox fx:id="jobCombo" layoutX="20.0" layoutY="74.0" prefHeight="36.0" prefWidth="298.0" promptText="Select Job" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <!-- Worker -->
+            <Label layoutX="20.0" layoutY="122.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Worker" />
+            <ComboBox fx:id="workerCombo" layoutX="20.0" layoutY="142.0" prefHeight="36.0" prefWidth="298.0" promptText="Select Worker" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <!-- Task Description -->
+            <Label layoutX="20.0" layoutY="190.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Task Description" />
+            <TextField fx:id="taskDescriptionTxt" layoutX="20.0" layoutY="210.0" prefHeight="36.0" prefWidth="298.0" promptText="Enter task description" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #52525B; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-padding: 0 10 0 10;" />
+
+            <!-- Due Date -->
+            <Label layoutX="20.0" layoutY="258.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Due Date" />
+            <DatePicker fx:id="dueDatePicker" layoutX="20.0" layoutY="278.0" prefHeight="36.0" prefWidth="298.0" promptText="Select due date" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <!-- Status -->
+            <Label layoutX="20.0" layoutY="326.0" style="-fx-text-fill: #E4E4E7; -fx-font-size: 12px; -fx-font-weight: bold;" text="Status" />
+            <ComboBox fx:id="statusCombo" layoutX="20.0" layoutY="346.0" prefHeight="36.0" prefWidth="298.0" promptText="Select status" style="-fx-background-color: #000000; -fx-control-inner-background: #000000; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+            <!-- Action Buttons: Save, Update, Delete -->
+            <Button fx:id="saveBtn" layoutX="20.0" layoutY="398.0" mnemonicParsing="false" onAction="#clickSave" prefHeight="34.0" prefWidth="92.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-border-color: #52525B; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Save" />
+            <Button fx:id="updateBtn" layoutX="123.0" layoutY="398.0" mnemonicParsing="false" onAction="#clickUpdate" prefHeight="34.0" prefWidth="92.0" style="-fx-background-color: #18181B; -fx-text-fill: #4ADE80; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Update" />
+            <Button fx:id="deleteBtn" layoutX="226.0" layoutY="398.0" mnemonicParsing="false" onAction="#clickDelete" prefHeight="34.0" prefWidth="92.0" style="-fx-background-color: #18181B; -fx-text-fill: #F87171; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Delete" />
+
+            <!-- Clear Form Button -->
+            <Button fx:id="clearFormBtn" layoutX="20.0" layoutY="442.0" mnemonicParsing="false" onAction="#clickClearForm" prefHeight="34.0" prefWidth="298.0" style="-fx-background-color: #000000; -fx-text-fill: #A1A1AA; -fx-font-weight: bold; -fx-border-color: #27272A; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Clear Form" />
          </children>
-      </VBox>
+      </AnchorPane>
    </children>
 </AnchorPane>

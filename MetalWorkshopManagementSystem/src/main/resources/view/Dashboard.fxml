@@ -4,124 +4,124 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane fx:id="dashboardPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #F4F6FA;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.DashboardController">
+<AnchorPane fx:id="dashboardPane" prefHeight="720.0" prefWidth="1080.0" style="-fx-background-color: #000000;" stylesheets="@../styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.metalworkshopmanagementsystem.controller.DashboardController">
    <children>
       <!-- Top Subtitle -->
-      <Label fx:id="overviewSubtitleLbl" layoutX="24.0" layoutY="12.0" style="-fx-text-fill: #6B7280; -fx-font-size: 13px;" text="Business overview for November 2026" />
+      <Label fx:id="overviewSubtitleLbl" layoutX="24.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Business overview for November 2026" />
 
       <!-- ===== Row 1: Primary KPI Cards ===== -->
       <!-- Active Jobs -->
-      <AnchorPane layoutX="24.0" layoutY="42.0" prefHeight="116.0" prefWidth="244.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="24.0" layoutY="42.0" prefHeight="116.0" prefWidth="244.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
          <children>
-            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #2E75B6; -fx-background-radius: 10 0 0 10;" />
-            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="ACTIVE JOBS" />
-            <Label fx:id="activeJobsLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #1F3864; -fx-font-size: 28px; -fx-font-weight: bold;" text="0" />
-            <Label fx:id="activeJobsHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px;" text="In cutting, fabrication &amp; painting" />
+            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #60A5FA; -fx-background-radius: 10 0 0 10;" />
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="ACTIVE JOBS" />
+            <Label fx:id="activeJobsLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 28px; -fx-font-weight: bold;" text="0" />
+            <Label fx:id="activeJobsHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #71717A; -fx-font-size: 11px;" text="In cutting, fabrication &amp; painting" />
          </children>
       </AnchorPane>
 
       <!-- Pending Quotations -->
-      <AnchorPane layoutX="286.0" layoutY="42.0" prefHeight="116.0" prefWidth="244.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="286.0" layoutY="42.0" prefHeight="116.0" prefWidth="244.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
          <children>
-            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #D9A441; -fx-background-radius: 10 0 0 10;" />
-            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="PENDING QUOTATIONS" />
-            <Label fx:id="pendingQuotationsLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #1F3864; -fx-font-size: 28px; -fx-font-weight: bold;" text="0" />
-            <Label fx:id="pendingQuotationsHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px;" text="Awaiting client approval" />
+            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #FACC15; -fx-background-radius: 10 0 0 10;" />
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="PENDING QUOTATIONS" />
+            <Label fx:id="pendingQuotationsLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 28px; -fx-font-weight: bold;" text="0" />
+            <Label fx:id="pendingQuotationsHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #71717A; -fx-font-size: 11px;" text="Awaiting client approval" />
          </children>
       </AnchorPane>
 
       <!-- Low-Stock Items -->
-      <AnchorPane layoutX="548.0" layoutY="42.0" prefHeight="116.0" prefWidth="244.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="548.0" layoutY="42.0" prefHeight="116.0" prefWidth="244.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
          <children>
-            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #D64545; -fx-background-radius: 10 0 0 10;" />
-            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="LOW-STOCK ITEMS" />
-            <Label fx:id="lowStockLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #1F3864; -fx-font-size: 28px; -fx-font-weight: bold;" text="0" />
-            <Label fx:id="lowStockHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px;" text="At or below reorder level" />
+            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #F87171; -fx-background-radius: 10 0 0 10;" />
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="LOW-STOCK ITEMS" />
+            <Label fx:id="lowStockLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #F87171; -fx-font-size: 28px; -fx-font-weight: bold;" text="0" />
+            <Label fx:id="lowStockHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #71717A; -fx-font-size: 11px;" text="At or below reorder level" />
          </children>
       </AnchorPane>
 
       <!-- Outstanding Balance -->
-      <AnchorPane layoutX="810.0" layoutY="42.0" prefHeight="116.0" prefWidth="246.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="810.0" layoutY="42.0" prefHeight="116.0" prefWidth="246.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
          <children>
-            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #2E9E5B; -fx-background-radius: 10 0 0 10;" />
-            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="OUTSTANDING BALANCE" />
-            <Label fx:id="outstandingBalanceLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #1F3864; -fx-font-size: 24px; -fx-font-weight: bold;" text="Rs. 0.00" />
-            <Label fx:id="outstandingBalanceHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px;" text="Receivable across active jobs" />
+            <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="116.0" prefWidth="6.0" style="-fx-background-color: #4ADE80; -fx-background-radius: 10 0 0 10;" />
+            <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="OUTSTANDING BALANCE" />
+            <Label fx:id="outstandingBalanceLbl" layoutX="20.0" layoutY="48.0" style="-fx-text-fill: #FAFAFA; -fx-font-size: 24px; -fx-font-weight: bold;" text="Rs. 0.00" />
+            <Label fx:id="outstandingBalanceHintLbl" layoutX="20.0" layoutY="86.0" style="-fx-text-fill: #71717A; -fx-font-size: 11px;" text="Receivable across active jobs" />
          </children>
       </AnchorPane>
 
       <!-- ===== Row 2: Workshop & Financial Snapshot Cards ===== -->
       <!-- Workshop Snapshot -->
-      <AnchorPane layoutX="24.0" layoutY="178.0" prefHeight="256.0" prefWidth="506.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="24.0" layoutY="178.0" prefHeight="256.0" prefWidth="506.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
          <children>
-            <Label layoutX="20.0" layoutY="16.0" style="-fx-text-fill: #1F3864; -fx-font-size: 15px; -fx-font-weight: bold;" text="Workshop Snapshot" />
-            <Label layoutX="20.0" layoutY="38.0" style="-fx-text-fill: #6B7280; -fx-font-size: 12px;" text="Current floor and client pipeline status" />
+            <Label layoutX="20.0" layoutY="16.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Workshop Snapshot" />
+            <Label layoutX="20.0" layoutY="38.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Current floor and client pipeline status" />
 
             <!-- Metric Pill 1 -->
-            <AnchorPane layoutX="20.0" layoutY="68.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #F9FAFC; -fx-border-color: #E5E7EB; -fx-background-radius: 8; -fx-border-radius: 8;">
+            <AnchorPane layoutX="20.0" layoutY="68.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #000000; -fx-border-color: #27272A; -fx-background-radius: 8; -fx-border-radius: 8;">
                <children>
-                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="OPEN INQUIRIES" />
-                  <Label fx:id="openInquiriesLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #1F3864; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
+                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="OPEN INQUIRIES" />
+                  <Label fx:id="openInquiriesLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #FAFAFA; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
                </children>
             </AnchorPane>
 
             <!-- Metric Pill 2 -->
-            <AnchorPane layoutX="262.0" layoutY="68.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #F9FAFC; -fx-border-color: #E5E7EB; -fx-background-radius: 8; -fx-border-radius: 8;">
+            <AnchorPane layoutX="262.0" layoutY="68.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #000000; -fx-border-color: #27272A; -fx-background-radius: 8; -fx-border-radius: 8;">
                <children>
-                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="COMPLETED JOBS" />
-                  <Label fx:id="completedJobsLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #2E9E5B; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
+                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="COMPLETED JOBS" />
+                  <Label fx:id="completedJobsLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #4ADE80; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
                </children>
             </AnchorPane>
 
             <!-- Metric Pill 3 -->
-            <AnchorPane layoutX="20.0" layoutY="158.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #F9FAFC; -fx-border-color: #E5E7EB; -fx-background-radius: 8; -fx-border-radius: 8;">
+            <AnchorPane layoutX="20.0" layoutY="158.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #000000; -fx-border-color: #27272A; -fx-background-radius: 8; -fx-border-radius: 8;">
                <children>
-                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="AVAILABLE OFF-CUTS" />
-                  <Label fx:id="availableOffcutsLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #1F3864; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
+                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="AVAILABLE OFF-CUTS" />
+                  <Label fx:id="availableOffcutsLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #FAFAFA; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
                </children>
             </AnchorPane>
 
             <!-- Metric Pill 4 -->
-            <AnchorPane layoutX="262.0" layoutY="158.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #F9FAFC; -fx-border-color: #E5E7EB; -fx-background-radius: 8; -fx-border-radius: 8;">
+            <AnchorPane layoutX="262.0" layoutY="158.0" prefHeight="76.0" prefWidth="224.0" style="-fx-background-color: #000000; -fx-border-color: #27272A; -fx-background-radius: 8; -fx-border-radius: 8;">
                <children>
-                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #6B7280; -fx-font-size: 11px; -fx-font-weight: bold;" text="ACTIVE WORKERS" />
-                  <Label fx:id="activeWorkersLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #1F3864; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
+                  <Label layoutX="14.0" layoutY="12.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 11px; -fx-font-weight: bold;" text="ACTIVE WORKERS" />
+                  <Label fx:id="activeWorkersLbl" layoutX="14.0" layoutY="34.0" style="-fx-text-fill: #FAFAFA; -fx-font-size: 20px; -fx-font-weight: bold;" text="0" />
                </children>
             </AnchorPane>
          </children>
       </AnchorPane>
 
       <!-- Financial & Inventory Summary -->
-      <AnchorPane layoutX="548.0" layoutY="178.0" prefHeight="256.0" prefWidth="508.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="548.0" layoutY="178.0" prefHeight="256.0" prefWidth="508.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
          <children>
-            <Label layoutX="20.0" layoutY="16.0" style="-fx-text-fill: #1F3864; -fx-font-size: 15px; -fx-font-weight: bold;" text="Financial &amp; Stock Overview" />
-            <Label layoutX="20.0" layoutY="38.0" style="-fx-text-fill: #6B7280; -fx-font-size: 12px;" text="Collected payments, quoted value, and stock valuation" />
+            <Label layoutX="20.0" layoutY="16.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Financial &amp; Stock Overview" />
+            <Label layoutX="20.0" layoutY="38.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Collected payments, quoted value, and stock valuation" />
 
-            <Label layoutX="20.0" layoutY="74.0" style="-fx-text-fill: #6B7280; -fx-font-size: 13px;" text="Total Quoted Value" />
-            <Label fx:id="totalQuotedLbl" layoutX="260.0" layoutY="74.0" prefWidth="226.0" style="-fx-text-fill: #1F3864; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
+            <Label layoutX="20.0" layoutY="74.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Total Quoted Value" />
+            <Label fx:id="totalQuotedLbl" layoutX="260.0" layoutY="74.0" prefWidth="226.0" style="-fx-text-fill: #FAFAFA; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
 
-            <Label layoutX="20.0" layoutY="114.0" style="-fx-text-fill: #6B7280; -fx-font-size: 13px;" text="Total Payments Collected" />
-            <Label fx:id="totalCollectedLbl" layoutX="260.0" layoutY="114.0" prefWidth="226.0" style="-fx-text-fill: #2E9E5B; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
+            <Label layoutX="20.0" layoutY="114.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Total Payments Collected" />
+            <Label fx:id="totalCollectedLbl" layoutX="260.0" layoutY="114.0" prefWidth="226.0" style="-fx-text-fill: #4ADE80; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
 
-            <Label layoutX="20.0" layoutY="154.0" style="-fx-text-fill: #6B7280; -fx-font-size: 13px;" text="Total Pending Balance" />
-            <Label fx:id="totalPendingLbl" layoutX="260.0" layoutY="154.0" prefWidth="226.0" style="-fx-text-fill: #D64545; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
+            <Label layoutX="20.0" layoutY="154.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Total Pending Balance" />
+            <Label fx:id="totalPendingLbl" layoutX="260.0" layoutY="154.0" prefWidth="226.0" style="-fx-text-fill: #F87171; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
 
-            <Label layoutX="20.0" layoutY="194.0" style="-fx-text-fill: #6B7280; -fx-font-size: 13px;" text="Raw Material Stock Value" />
-            <Label fx:id="stockValueLbl" layoutX="260.0" layoutY="194.0" prefWidth="226.0" style="-fx-text-fill: #2E75B6; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
+            <Label layoutX="20.0" layoutY="194.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 13px;" text="Raw Material Stock Value" />
+            <Label fx:id="stockValueLbl" layoutX="260.0" layoutY="194.0" prefWidth="226.0" style="-fx-text-fill: #60A5FA; -fx-font-size: 14px; -fx-font-weight: bold; -fx-alignment: CENTER_RIGHT;" text="Rs. 0.00" />
          </children>
       </AnchorPane>
 
       <!-- ===== Row 3: Quick Actions Card ===== -->
-      <AnchorPane layoutX="24.0" layoutY="454.0" prefHeight="118.0" prefWidth="1032.0" style="-fx-background-color: white; -fx-border-color: #D9DEE7; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="24.0" layoutY="454.0" prefHeight="118.0" prefWidth="1032.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
          <children>
-            <Label layoutX="20.0" layoutY="16.0" style="-fx-text-fill: #1F3864; -fx-font-size: 15px; -fx-font-weight: bold;" text="Quick Actions" />
-            <Label layoutX="20.0" layoutY="38.0" style="-fx-text-fill: #6B7280; -fx-font-size: 12px;" text="Jump straight into frequent workshop tasks" />
+            <Label layoutX="20.0" layoutY="16.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Quick Actions" />
+            <Label layoutX="20.0" layoutY="38.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Jump straight into frequent workshop tasks" />
 
-            <Button fx:id="newEstimateBtn" layoutX="20.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickNewEstimate" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: #2E75B6; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="New Estimate" />
-            <Button fx:id="newJobOrderBtn" layoutX="188.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickNewJobOrder" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: #2E9E5B; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Job Orders" />
-            <Button fx:id="recordPaymentBtn" layoutX="356.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickRecordPayment" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: #1F3864; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Record Payment" />
-            <Button fx:id="viewStockBtn" layoutX="524.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickViewStock" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: white; -fx-text-fill: #1F3864; -fx-font-weight: bold; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Material Stock" />
-            <Button fx:id="refreshBtn" layoutX="882.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickRefresh" prefHeight="36.0" prefWidth="130.0" style="-fx-background-color: white; -fx-text-fill: #374151; -fx-font-weight: bold; -fx-border-color: #D9DEE7; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Refresh" />
+            <Button fx:id="newEstimateBtn" layoutX="20.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickNewEstimate" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: #27272A; -fx-text-fill: #FFFFFF; -fx-border-color: #52525B; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="New Estimate" />
+            <Button fx:id="newJobOrderBtn" layoutX="188.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickNewJobOrder" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: #18181B; -fx-text-fill: #4ADE80; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Job Orders" />
+            <Button fx:id="recordPaymentBtn" layoutX="356.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickRecordPayment" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: #18181B; -fx-text-fill: #FAFAFA; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Record Payment" />
+            <Button fx:id="viewStockBtn" layoutX="524.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickViewStock" prefHeight="36.0" prefWidth="156.0" style="-fx-background-color: #18181B; -fx-text-fill: #E4E4E7; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Material Stock" />
+            <Button fx:id="refreshBtn" layoutX="882.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickRefresh" prefHeight="36.0" prefWidth="130.0" style="-fx-background-color: #000000; -fx-text-fill: #A1A1AA; -fx-border-color: #27272A; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Refresh" />
          </children>
       </AnchorPane>
    </children>

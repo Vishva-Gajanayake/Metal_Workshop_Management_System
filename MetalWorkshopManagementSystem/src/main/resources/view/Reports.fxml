@@ -57,7 +57,7 @@
       <!-- ==================== ROW 2 ==================== -->
 
       <!-- Card 4: Material Usage and Waste -->
-      <AnchorPane layoutX="24.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="24.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;" visible="false">
          <children>
             <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Material Usage and Waste" />
             <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Issued material vs off-cuts reused" />
@@ -71,7 +71,7 @@
       </AnchorPane>
 
       <!-- Card 5: Job Status Report -->
-      <AnchorPane layoutX="374.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="374.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;" visible="false">
          <children>
             <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Job Status Report" />
             <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="All jobs with stage and balance" />
@@ -85,7 +85,7 @@
       </AnchorPane>
 
       <!-- Card 6: Worker Wage Ledger -->
-      <AnchorPane layoutX="724.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="724.0" layoutY="264.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;" visible="false">
          <children>
             <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Worker Wage Ledger" />
             <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Attendance, advances and wages" />
@@ -101,7 +101,7 @@
       <!-- ==================== ROW 3 ==================== -->
 
       <!-- Card 7: Monthly Financial Summary -->
-      <AnchorPane layoutX="24.0" layoutY="486.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;">
+      <AnchorPane layoutX="24.0" layoutY="486.0" prefHeight="204.0" prefWidth="332.0" style="-fx-background-color: #09090B; -fx-border-color: #27272A; -fx-background-radius: 10; -fx-border-radius: 10;" visible="false">
          <children>
             <Label layoutX="20.0" layoutY="18.0" style="-fx-text-fill: #FFFFFF; -fx-font-size: 15px; -fx-font-weight: bold;" text="Monthly Financial Summary" />
             <Label layoutX="20.0" layoutY="42.0" style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Revenue, cost and profit" />

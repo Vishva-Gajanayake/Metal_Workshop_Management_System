@@ -123,7 +123,7 @@ public class AttendanceController implements Initializable {
                                 worker.setOvertime(ot);
                             }
                         } catch (NumberFormatException e) {
-                            // Keep previous valid overtime value
+                            new Alert(Alert.AlertType.ERROR, "Invalid overtime value!").show();
                         }
                     }
                 });

@@ -72,7 +72,14 @@ public class BackupLog {
 
     @Override
     public String toString() {
-        return "BackupLog{" + "backupId=" + backupId + ", createdBy=" + createdBy + ", backupType=" + backupType + ", filePath=" + filePath + ", backupStatus=" + backupStatus + ", createdAt=" + createdAt + '}';
+        return "BackupLog{" 
+                + "backupId=" + backupId 
+                + ", createdBy=" + createdBy 
+                + ", backupType=" + backupType 
+                + ", filePath=" + filePath 
+                + ", backupStatus=" + backupStatus 
+                + ", createdAt=" + createdAt 
+                + '}';
     }
    
 }

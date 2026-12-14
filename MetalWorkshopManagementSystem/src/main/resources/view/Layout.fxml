@@ -195,7 +195,7 @@
                         <Font size="14.0" />
                      </font>
                   </Button>
-                  <Button fx:id="backupRestoreBtn" alignment="TOP_LEFT" mnemonicParsing="false" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Backup &amp; Restore">
+                  <Button fx:id="backupRestoreBtn" alignment="TOP_LEFT" mnemonicParsing="false" onAction="#navBtnBackupRestore" prefHeight="26.0" prefWidth="184.0" style="-fx-background-color: transparent; -fx-text-fill: #E4E4E7;" styleClass="navBtn" text="Backup &amp; Restore">
                      <VBox.margin>
                         <Insets left="15.0" />
                      </VBox.margin>

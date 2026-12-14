@@ -315,6 +315,11 @@ public class LayoutController implements Initializable {
     void navBtnReports(ActionEvent event) throws IOException{
         loadView("Reports", "Reports", reportsBtn);
     }
+    
+    @FXML
+    void navBtnBackupRestore(ActionEvent event) throws IOException {
+        loadView("BackupRestore", "Backup & Restore", backupRestoreBtn);
+    }
 
     @FXML
     void clickLogoutBtn(ActionEvent event) throws IOException {

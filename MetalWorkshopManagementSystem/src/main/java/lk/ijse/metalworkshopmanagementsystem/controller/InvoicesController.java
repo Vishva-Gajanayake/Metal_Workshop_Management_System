@@ -42,6 +42,7 @@ import net.sf.jasperreports.engine.JasperExportManager;
 import net.sf.jasperreports.engine.JasperFillManager;
 import net.sf.jasperreports.engine.JasperPrint;
 import net.sf.jasperreports.engine.JasperReport;
+import net.sf.jasperreports.view.JasperViewer;
 
 public class InvoicesController implements Initializable {
 
@@ -308,7 +309,31 @@ public class InvoicesController implements Initializable {
             new Alert(Alert.AlertType.WARNING, "Please select an invoice row first!").show();
             return;
         }
-        exportInvoicePdf(selectedInvoiceId);
+        previewInvoice(selectedInvoiceId);
+    }
+    
+    private void previewInvoice(int invoiceId) {
+        try {
+            Connection conn = DBConnection.getInstance().getConnection();
+
+            InputStream inputStream = getClass().getResourceAsStream("/reports/invoice.jrxml");
+            if (inputStream == null) {
+                new Alert(Alert.AlertType.ERROR, "Report template not found!").show();
+                return;
+            }
+
+            JasperReport jr = JasperCompileManager.compileReport(inputStream);
+
+            Map<String, Object> params = new HashMap<>();
+            params.put("INVOICE_ID", invoiceId);
+
+            JasperPrint jp = JasperFillManager.fillReport(jr, params, conn);
+
+            JasperViewer.viewReport(jp, false);
+
+        } catch (Exception e) {
+            new Alert(Alert.AlertType.ERROR, "Something went wrong printing invoice!").show();
+        }
     }
 
     private void exportInvoicePdf(int invoiceId) {

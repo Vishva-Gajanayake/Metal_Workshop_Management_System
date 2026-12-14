@@ -26,7 +26,7 @@
                         <VBox spacing="6.0">
                            <children>
                               <Label style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Backup Folder" />
-                              <TextField fx:id="backupFolderField" onMouseClicked="#selectBackup" prefHeight="38.0" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #71717A; -fx-border-color: #52525B; -fx-border-width: 1; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 0 12;" />
+                              <TextField fx:id="backupFolderField" onMouseClicked="#selectBackup" prefHeight="38.0" promptText="Choose a folder" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #71717A; -fx-border-color: #52525B; -fx-border-width: 1; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 0 12;" />
                            </children>
                         </VBox>
                         <Button fx:id="backupNowBtn" mnemonicParsing="false" onAction="#clickBackupNow" prefHeight="38.0" prefWidth="150.0" style="-fx-background-color: #16A34A; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Backup Now" />
@@ -39,7 +39,7 @@
                         <VBox spacing="6.0">
                            <children>
                               <Label style="-fx-text-fill: #A1A1AA; -fx-font-size: 12px;" text="Backup File" />
-                              <TextField fx:id="restoreFileField" onMouseClicked="#selectRestoreFile" prefHeight="38.0" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #71717A; -fx-border-color: #52525B; -fx-border-width: 1; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 0 12;" />
+                              <TextField fx:id="restoreFileField" onMouseClicked="#selectRestoreFile" prefHeight="38.0" promptText="Choose a .sql file" style="-fx-background-color: #000000; -fx-text-fill: #FAFAFA; -fx-prompt-text-fill: #71717A; -fx-border-color: #52525B; -fx-border-width: 1; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 0 12;" />
                            </children>
                         </VBox>
                         <Button fx:id="restoreBtn" mnemonicParsing="false" onAction="#clickRestoreBackup" prefHeight="38.0" prefWidth="130.0" style="-fx-background-color: #DC2626; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand;" text="Restore" />

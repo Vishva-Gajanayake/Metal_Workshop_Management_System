@@ -88,7 +88,7 @@ public class ClientsController implements Initializable {
 
     //---------------------- REGEX ----------------------
 
-    private final String CLIENT_NAME_REGEX = "^[A-Za-z]+(?:\\s+[A-Za-z]+)*$";
+    private final String CLIENT_NAME_REGEX = "^[A-Za-z.]+(?:\\s+[A-Za-z.]+)*$";
     private final String CLIENT_PHONE_REGEX = "^(?:(?:\\+94|0094|94)[\\s.-]?(?:0)?[1-9]\\d{8}|0(?:[1-9]\\d{8}))$";
     private final String CLIENT_EMAIL_REGEX = "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$";
     private final String CLIENT_ADDRESS_REGEX = "^[A-Za-z0-9\\s,./#\\\\-]+$";

@@ -94,7 +94,7 @@ public class WorkersController implements Initializable {
 
     //---------------------- REGEX ----------------------
 
-    private static final String NAME_REGEX = "^[A-Za-z]+(?:\\s+[A-Za-z]+)*$";
+    private static final String NAME_REGEX = "^[A-Za-z.]+(?:\\s+[A-Za-z.]+)*$";
     private static final String PHONE_REGEX = "^0\\d{9}$";
     private static final String MONEY_REGEX = "^\\d{1,8}(\\.\\d{1,2})?$";
 

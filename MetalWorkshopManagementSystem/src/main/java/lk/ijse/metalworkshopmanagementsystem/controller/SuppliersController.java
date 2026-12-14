@@ -81,7 +81,7 @@ public class SuppliersController implements Initializable {
 
     //---------------------- REGEX ----------------------
 
-    private final String SUPPLIER_NAME_REGEX = "^[A-Za-z]+(?:\\s+[A-Za-z]+)*$";
+    private final String SUPPLIER_NAME_REGEX = "^[A-Za-z.]+(?:\\s+[A-Za-z.]+)*$";
     private final String SUPPLIER_PHONE_REGEX = "^(?:(?:\\+94|0094|94)[\\s.-]?(?:0)?[1-9]\\d{8}|0(?:[1-9]\\d{8}))$";
     private final String SUPPLIER_ADDRESS_REGEX = "^[A-Za-z0-9\\s,./#\\\\-]+$";
 

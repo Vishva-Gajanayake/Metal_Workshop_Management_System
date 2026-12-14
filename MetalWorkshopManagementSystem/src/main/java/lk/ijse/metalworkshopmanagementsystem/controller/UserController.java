@@ -94,7 +94,7 @@ public class UserController implements Initializable {
 
     private static final String USERNAME_REGEX = "^[A-Za-z][A-Za-z0-9_]{3,19}$";
     private static final String PASSWORD_REGEX = "^.{8,}$";
-    private static final String NAME_REGEX = "^[A-Za-z]+(?:\\s+[A-Za-z]+)*$";
+    private static final String NAME_REGEX = "^[A-Za-z.]+(?:\\s+[A-Za-z.]+)*$";
 
     @Override
     public void initialize(URL url, ResourceBundle rb) {
